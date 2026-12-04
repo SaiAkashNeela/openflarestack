@@ -5,57 +5,57 @@ Decide in `data/overrides.json`, e.g. `"owner/repo": { "status": "listed", "cate
 
 | Repo | Stars | Why | Model says |
 |---|---|---|---|
-| [payloadcms/payload](https://github.com/payloadcms/payload) | 46106 | Low confidence (library, 0.60) | library, CMS & docs, 0.6 |
-| [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) | 43032 | Licence GitHub couldn’t identify (NOASSERTION) | app, AI tools, 0.8 |
-| [chthollyphile/folia-major](https://github.com/chthollyphile/folia-major) | 13924 | Low confidence (app, 0.55) | app, Files & storage, 0.55 |
-| [midudev/autoskills](https://github.com/midudev/autoskills) | 7025 | Licence GitHub couldn’t identify (NOASSERTION) | app, Developer tools, 0.9 |
-| [Helicone/helicone](https://github.com/Helicone/helicone) | 6301 | Low confidence (app, 0.60) | app, AI tools, 0.6 |
-| [shuaiplus/nodewarden](https://github.com/shuaiplus/nodewarden) | 4411 | Licence GitHub couldn’t identify (NOASSERTION) | app, Auth & security, 0.9 |
-| [Javis603/token-monitor](https://github.com/Javis603/token-monitor) | 4068 | Low confidence (app, 0.55) | app, Developer tools, 0.55 |
-| [huangxd-/danmu_api](https://github.com/huangxd-/danmu_api) | 3677 | Low confidence (library, 0.50) | library, Files & storage, 0.5 |
-| [Ikaleio/lm-detector](https://github.com/Ikaleio/lm-detector) | 3269 | Low confidence (app, 0.70) | app, AI tools, 0.7 |
-| [sethcottle/littlelink](https://github.com/sethcottle/littlelink) | 3146 | Low confidence (starter, 0.65) | starter, Personal, 0.65 |
-| [ling-drag0n/CloudPaste](https://github.com/ling-drag0n/CloudPaste) | 2740 | Licence GitHub couldn’t identify (NOASSERTION) | app, Files & storage, 0.9 |
+| [payloadcms/payload](https://github.com/payloadcms/payload) | 46127 | Low confidence (library, 0.60) | library, CMS & docs, 0.6 |
+| [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) | 43111 | Licence GitHub couldn’t identify (NOASSERTION) | app, AI tools, 0.8 |
+| [chthollyphile/folia-major](https://github.com/chthollyphile/folia-major) | 13975 | Low confidence (app, 0.55) | app, Files & storage, 0.55 |
+| [midudev/autoskills](https://github.com/midudev/autoskills) | 7028 | Licence GitHub couldn’t identify (NOASSERTION) | app, Developer tools, 0.9 |
+| [Helicone/helicone](https://github.com/Helicone/helicone) | 6303 | Low confidence (app, 0.60) | app, AI tools, 0.6 |
+| [shuaiplus/nodewarden](https://github.com/shuaiplus/nodewarden) | 4430 | Licence GitHub couldn’t identify (NOASSERTION) | app, Auth & security, 0.9 |
+| [Javis603/token-monitor](https://github.com/Javis603/token-monitor) | 4094 | Low confidence (app, 0.55) | app, Developer tools, 0.55 |
+| [huangxd-/danmu_api](https://github.com/huangxd-/danmu_api) | 3684 | Low confidence (library, 0.50) | library, Files & storage, 0.5 |
+| [Ikaleio/lm-detector](https://github.com/Ikaleio/lm-detector) | 3346 | Low confidence (app, 0.70) | app, AI tools, 0.7 |
+| [sethcottle/littlelink](https://github.com/sethcottle/littlelink) | 3147 | Low confidence (starter, 0.65) | starter, Personal, 0.65 |
+| [ling-drag0n/CloudPaste](https://github.com/ling-drag0n/CloudPaste) | 2742 | Licence GitHub couldn’t identify (NOASSERTION) | app, Files & storage, 0.9 |
 | [1234567Yang/cf-proxy-ex](https://github.com/1234567Yang/cf-proxy-ex) | 1890 | Licence GitHub couldn’t identify (NOASSERTION) | app, Developer tools, 0.9 |
-| [wu529778790/panhub.shenzjd.com](https://github.com/wu529778790/panhub.shenzjd.com) | 1875 | Licence GitHub couldn’t identify (NOASSERTION) | app, Files & storage, 0.55 |
-| [willswire/unifi-ddns](https://github.com/willswire/unifi-ddns) | 1293 | Low confidence (app, 0.65) | app, Remote access, 0.65 |
-| [zhihui-hu/one-ip](https://github.com/zhihui-hu/one-ip) | 1281 | Low confidence (app, 0.75) | app, Developer tools, 0.75 |
+| [wu529778790/panhub.shenzjd.com](https://github.com/wu529778790/panhub.shenzjd.com) | 1878 | Licence GitHub couldn’t identify (NOASSERTION) | app, Files & storage, 0.55 |
+| [willswire/unifi-ddns](https://github.com/willswire/unifi-ddns) | 1294 | Low confidence (app, 0.65) | app, Remote access, 0.65 |
+| [zhihui-hu/one-ip](https://github.com/zhihui-hu/one-ip) | 1282 | Low confidence (app, 0.75) | app, Developer tools, 0.75 |
 | [fcakyon/claude-codex-settings](https://github.com/fcakyon/claude-codex-settings) | 1226 | Low confidence (app, 0.85) | app, Developer tools, 0.85 |
-| [shuaiplus/inkstone](https://github.com/shuaiplus/inkstone) | 1213 | Licence GitHub couldn’t identify (NOASSERTION) | app, Notes, 0.9 |
+| [shuaiplus/inkstone](https://github.com/shuaiplus/inkstone) | 1215 | Licence GitHub couldn’t identify (NOASSERTION) | app, Notes, 0.9 |
 | [cloudflare/sandbox-sdk](https://github.com/cloudflare/sandbox-sdk) | 1176 | Licence GitHub couldn’t identify (NOASSERTION) | library, Developer tools, 0.85 |
 | [nellimonix/warp-config-generator-vercel](https://github.com/nellimonix/warp-config-generator-vercel) | 1066 | Low confidence (demo, 0.60) | demo, Remote access, 0.6 |
-| [kody-hq/kody](https://github.com/kody-hq/kody) | 1025 | Licence GitHub couldn’t identify (NOASSERTION) | app, AI tools, 0.6 |
-| [Moe-Sakura/SearchGal](https://github.com/Moe-Sakura/SearchGal) | 865 | Low confidence (app, 0.50) | app, Personal, 0.5 |
+| [kody-hq/kody](https://github.com/kody-hq/kody) | 1042 | Licence GitHub couldn’t identify (NOASSERTION) | app, AI tools, 0.6 |
+| [Moe-Sakura/SearchGal](https://github.com/Moe-Sakura/SearchGal) | 867 | Low confidence (app, 0.50) | app, Personal, 0.5 |
 | [Zibri/cloudflare-cors-anywhere](https://github.com/Zibri/cloudflare-cors-anywhere) | 839 | Low confidence (library, 0.60) | library, Developer tools, 0.6 |
-| [remorses/holocron](https://github.com/remorses/holocron) | 823 | Licence GitHub couldn’t identify (NOASSERTION) | library, CMS & docs, 0.65 |
-| [aeonfun/aeon](https://github.com/aeonfun/aeon) | 801 | Low confidence (library, 0.50) | library, AI tools, 0.5 |
+| [remorses/holocron](https://github.com/remorses/holocron) | 825 | Licence GitHub couldn’t identify (NOASSERTION) | library, CMS & docs, 0.65 |
+| [aeonfun/aeon](https://github.com/aeonfun/aeon) | 802 | Low confidence (library, 0.50) | library, AI tools, 0.5 |
 | [xepes0/wloc](https://github.com/xepes0/wloc) | 787 | Low confidence (library, 0.60) | library, Personal, 0.6 |
 | [openstory-so/openstory](https://github.com/openstory-so/openstory) | 731 | Low confidence (app, 0.70) | app, AI tools, 0.7 |
 | [haradakashiwa/ternssh](https://github.com/haradakashiwa/ternssh) | 667 | Licence GitHub couldn’t identify (NOASSERTION) | app, Remote access, 0.8 |
 | [Kwisma/cf-SubCloud](https://github.com/Kwisma/cf-SubCloud) | 608 | Low confidence (demo, 0.60) | demo, Remote access, 0.6 |
 | [miantiao-me/cloud-code](https://github.com/miantiao-me/cloud-code) | 563 | Low confidence (app, 0.60) | app, AI tools, 0.6 |
-| [lifeafter619/Aboard](https://github.com/lifeafter619/Aboard) | 557 | Low confidence (app, 0.70) | app, Personal, 0.7 |
+| [lifeafter619/Aboard](https://github.com/lifeafter619/Aboard) | 555 | Low confidence (app, 0.70) | app, Personal, 0.7 |
 | [fangyuan99/cookie-share](https://github.com/fangyuan99/cookie-share) | 535 | Low confidence (library, 0.55) | library, Personal, 0.55 |
 | [dxos/dxos](https://github.com/dxos/dxos) | 532 | Licence GitHub couldn’t identify (NOASSERTION) | library, Developer tools, 0.75 |
 | [OpenListTeam/OpenList-APIPages](https://github.com/OpenListTeam/OpenList-APIPages) | 516 | Low confidence (library, 0.60) | library, Developer tools, 0.6 |
 | [ziweiknows/ziwei-chart](https://github.com/ziweiknows/ziwei-chart) | 516 | Low confidence (app, 0.70) | app, Personal, 0.7 |
-| [coreply/coreply](https://github.com/coreply/coreply) | 483 | Low confidence (app, 0.70) | app, AI tools, 0.7 |
+| [coreply/coreply](https://github.com/coreply/coreply) | 484 | Low confidence (app, 0.70) | app, AI tools, 0.7 |
 | [zeropl/2FA](https://github.com/zeropl/2FA) | 479 | Low confidence (app, 0.75) | app, Auth & security, 0.75 |
 | [JeffreyCA/spotify-recently-played-readme](https://github.com/JeffreyCA/spotify-recently-played-readme) | 474 | Low confidence (app, 0.60) | app, Personal, 0.6 |
 | [zonghaoyuan/infiplot](https://github.com/zonghaoyuan/infiplot) | 393 | Low confidence (app, 0.75) | app, AI tools, 0.75 |
 | [oirge/Mineradio](https://github.com/oirge/Mineradio) | 382 | Licence GitHub couldn’t identify (NOASSERTION) | app, Media, 0.95 |
 | [wong2/cf-mailroom](https://github.com/wong2/cf-mailroom) | 356 | Licence GitHub couldn’t identify (NOASSERTION) | app, Email, 0.9 |
 | [cloudflare/claude-managed-agents](https://github.com/cloudflare/claude-managed-agents) | 339 | Low confidence (starter, 0.60) | starter, AI tools, 0.6 |
-| [realchendahuang/sub-store-cloudflare](https://github.com/realchendahuang/sub-store-cloudflare) | 328 | Low confidence (library, 0.55) | library, Personal, 0.55 |
+| [realchendahuang/sub-store-cloudflare](https://github.com/realchendahuang/sub-store-cloudflare) | 329 | Low confidence (library, 0.55) | library, Personal, 0.55 |
 | [okdargy/fxTikTok](https://github.com/okdargy/fxTikTok) | 318 | Licence GitHub couldn’t identify (NOASSERTION) | app, Community, 0.7 |
 | [joeseesun/qiaomu-blog-opensource](https://github.com/joeseesun/qiaomu-blog-opensource) | 302 | Low confidence (starter, 0.55) | starter, CMS & docs, 0.55 |
 | [xixu-me/deeplx](https://github.com/xixu-me/deeplx) | 297 | Low confidence (library, 0.70) | library, Developer tools, 0.7 |
 | [nirholas/three.ws](https://github.com/nirholas/three.ws) | 289 | Low confidence (library, 0.50) | library, AI tools, 0.5 |
-| [roseforyou/cf-outlook-email](https://github.com/roseforyou/cf-outlook-email) | 284 | Low confidence (app, 0.70) | app, Email, 0.7 |
-| [0xdps/emailflare](https://github.com/0xdps/emailflare) | 276 | Licence GitHub couldn’t identify (NOASSERTION) | app, Email, 0.8 |
+| [roseforyou/cf-outlook-email](https://github.com/roseforyou/cf-outlook-email) | 286 | Low confidence (app, 0.70) | app, Email, 0.7 |
+| [0xdps/emailflare](https://github.com/0xdps/emailflare) | 277 | Licence GitHub couldn’t identify (NOASSERTION) | app, Email, 0.8 |
 | [fishjar/kiss-worker](https://github.com/fishjar/kiss-worker) | 249 | Low confidence (app, 0.60) | app, Personal, 0.6 |
-| [frostbase-dev/frostbase](https://github.com/frostbase-dev/frostbase) | 246 | Low confidence (app, 0.70) | app, Developer tools, 0.7 |
-| [cinepro-org/core](https://github.com/cinepro-org/core) | 222 | Licence GitHub couldn’t identify (NOASSERTION) | library, Files & storage, 0.75 |
+| [frostbase-dev/frostbase](https://github.com/frostbase-dev/frostbase) | 245 | Low confidence (app, 0.70) | app, Developer tools, 0.7 |
+| [cinepro-org/core](https://github.com/cinepro-org/core) | 223 | Licence GitHub couldn’t identify (NOASSERTION) | library, Files & storage, 0.75 |
 | [TinsFox/github-hosts](https://github.com/TinsFox/github-hosts) | 218 | Low confidence (library, 0.60) | library, Developer tools, 0.6 |
 | [mirza-rizvi/ResolveHQ](https://github.com/mirza-rizvi/ResolveHQ) | 215 | Licence GitHub couldn’t identify (NOASSERTION) | app, Business, 0.9 |
 | [JeffreyCA/lastfm-recently-played-readme](https://github.com/JeffreyCA/lastfm-recently-played-readme) | 187 | Low confidence (app, 0.60) | app, Personal, 0.6 |
@@ -70,25 +70,26 @@ Decide in `data/overrides.json`, e.g. `"owner/repo": { "status": "listed", "cate
 | [heyo-sh/heyo-docs](https://github.com/heyo-sh/heyo-docs) | 134 | Low confidence (library, 0.70) | library, CMS & docs, 0.7 |
 | [dogxii/60s-web](https://github.com/dogxii/60s-web) | 124 | Low confidence (app, 0.70) | app, Personal, 0.7 |
 | [nas-tool/warpkey](https://github.com/nas-tool/warpkey) | 124 | Low confidence (library, 0.60) | library, Remote access, 0.6 |
+| [XTxiaoting14332/fake-ai-api](https://github.com/XTxiaoting14332/fake-ai-api) | 124 | Low confidence (demo, 0.65) | demo, AI tools, 0.65 |
 | [Malith-Rukshan/Auto-Reaction-Bot](https://github.com/Malith-Rukshan/Auto-Reaction-Bot) | 123 | Low confidence (app, 0.75) | app, Chat & realtime, 0.75 |
-| [XTxiaoting14332/fake-ai-api](https://github.com/XTxiaoting14332/fake-ai-api) | 123 | Low confidence (demo, 0.65) | demo, AI tools, 0.65 |
 | [INP146/HomePage](https://github.com/INP146/HomePage) | 121 | Low confidence (starter, 0.65) | starter, Personal, 0.65 |
 | [midudev/100cosas.dev](https://github.com/midudev/100cosas.dev) | 118 | Licence GitHub couldn’t identify (NOASSERTION) | app, CMS & docs, 0.5 |
 | [YeShengDe/AddressGeneratorFe](https://github.com/YeShengDe/AddressGeneratorFe) | 115 | Low confidence (app, 0.60) | app, Developer tools, 0.6 |
 | [rohanprasadofficial/cloudflare-analytics-explorer](https://github.com/rohanprasadofficial/cloudflare-analytics-explorer) | 113 | Low confidence (app, 0.70) | app, Analytics, 0.7 |
 | [wookat/speaktype](https://github.com/wookat/speaktype) | 110 | Low confidence (library, 0.55) | library, AI tools, 0.55 |
 | [G4brym/workers-research](https://github.com/G4brym/workers-research) | 109 | Low confidence (app, 0.75) | app, AI tools, 0.75 |
+| [ihsangan/valid](https://github.com/ihsangan/valid) | 107 | Licence GitHub couldn’t identify (NOASSERTION) | library, Developer tools, 0.55 |
 | [felipeadeildo/whatsapp-mcp](https://github.com/felipeadeildo/whatsapp-mcp) | 106 | Low confidence (app, 0.70) | app, AI tools, 0.7 |
-| [ihsangan/valid](https://github.com/ihsangan/valid) | 106 | Licence GitHub couldn’t identify (NOASSERTION) | library, Developer tools, 0.55 |
-| [iamLiquidX/telegram-clone-worker](https://github.com/iamLiquidX/telegram-clone-worker) | 103 | Low confidence (app, 0.75) | app, Chat & realtime, 0.75 |
+| [iamLiquidX/telegram-clone-worker](https://github.com/iamLiquidX/telegram-clone-worker) | 104 | Low confidence (app, 0.75) | app, Chat & realtime, 0.75 |
+| [cloudmail-hq/cloudmail](https://github.com/cloudmail-hq/cloudmail) | 102 | Licence GitHub couldn’t identify (NOASSERTION) | app, Email, 0.9 |
 | [kaikhq/invoice-helper](https://github.com/kaikhq/invoice-helper) | 96 | Low confidence (app, 0.65) | app, Business, 0.65 |
 | [OpenMarch/OpenMarch](https://github.com/OpenMarch/OpenMarch) | 96 | Low confidence (demo, 0.50) | demo, Business, 0.5 |
 | [Soul-Brews-Studio/arra-oracle-v3](https://github.com/Soul-Brews-Studio/arra-oracle-v3) | 96 | Licence GitHub couldn’t identify (NOASSERTION) | app, AI tools, 0.6 |
 | [blue-pen5805/llm-proxy-on-cloudflare-workers](https://github.com/blue-pen5805/llm-proxy-on-cloudflare-workers) | 94 | Low confidence (app, 0.70) | app, AI tools, 0.7 |
 | [loadchange/wx2md-worker](https://github.com/loadchange/wx2md-worker) | 93 | Low confidence (app, 0.65) | app, CMS & docs, 0.65 |
-| [sardorml/captureflow](https://github.com/sardorml/captureflow) | 93 | Licence GitHub couldn’t identify (NOASSERTION) | app, Media, 0.95 |
+| [sardorml/captureflow](https://github.com/sardorml/captureflow) | 92 | Licence GitHub couldn’t identify (NOASSERTION) | app, Media, 0.95 |
 | [verkyer/vps-jsq](https://github.com/verkyer/vps-jsq) | 92 | Low confidence (app, 0.65) | app, Personal, 0.65 |
-| [Paymug/paymug](https://github.com/Paymug/paymug) | 88 | Licence GitHub couldn’t identify (NOASSERTION) | app, Business, 0.85 |
+| [Paymug/paymug](https://github.com/Paymug/paymug) | 89 | Licence GitHub couldn’t identify (NOASSERTION) | app, Business, 0.85 |
 | [mskatoni/ni-mail](https://github.com/mskatoni/ni-mail) | 85 | Low confidence (app, 0.60) | app, Email, 0.6 |
 | [GMWalletApp/gmshop-edge](https://github.com/GMWalletApp/gmshop-edge) | 80 | Low confidence (app, 0.75) | app, Business, 0.75 |
 | [OpenSourceAGI/qwksearch-research-agent](https://github.com/OpenSourceAGI/qwksearch-research-agent) | 80 | Licence GitHub couldn’t identify (NOASSERTION) | app, AI tools, 0.55 |
@@ -107,9 +108,9 @@ Decide in `data/overrides.json`, e.g. `"owner/repo": { "status": "listed", "cate
 | [thinkst/package-proxy](https://github.com/thinkst/package-proxy) | 53 | Low confidence (app, 0.70) | app, Developer tools, 0.7 |
 | [dext7r/anyrouter](https://github.com/dext7r/anyrouter) | 52 | Low confidence (library, 0.55) | library, Developer tools, 0.55 |
 | [Anomi-oo/wow-origin](https://github.com/Anomi-oo/wow-origin) | 50 | Low confidence (library, 0.55) | library, Files & storage, 0.55 |
-| [dinasaur404/platform-template](https://github.com/dinasaur404/platform-template) | 49 | Licence GitHub couldn’t identify (NOASSERTION) | starter, Developer tools, 0.75 |
-| [drawcms/drawcms](https://github.com/drawcms/drawcms) | 49 | Low confidence (app, 0.75) | app, Developer tools, 0.75 |
+| [drawcms/drawcms](https://github.com/drawcms/drawcms) | 50 | Low confidence (app, 0.75) | app, Developer tools, 0.75 |
 | [project-epb/flaredrive-rev](https://github.com/project-epb/flaredrive-rev) | 49 | Low confidence (app, 0.75) | app, Files & storage, 0.75 |
+| [dinasaur404/platform-template](https://github.com/dinasaur404/platform-template) | 48 | Licence GitHub couldn’t identify (NOASSERTION) | starter, Developer tools, 0.75 |
 | [Eq52/Bismuth-Player](https://github.com/Eq52/Bismuth-Player) | 48 | Low confidence (app, 0.60) | app, Files & storage, 0.6 |
 | [sslboard/throwaway](https://github.com/sslboard/throwaway) | 48 | Low confidence (app, 0.60) | app, Developer tools, 0.6 |
 | [biaw/phone](https://github.com/biaw/phone) | 47 | Low confidence (app, 0.65) | app, Notifications, 0.65 |
@@ -209,6 +210,7 @@ Decide in `data/overrides.json`, e.g. `"owner/repo": { "status": "listed", "cate
 | [nirholas/robinhood-mcp](https://github.com/nirholas/robinhood-mcp) | 11 | Low confidence (library, 0.70) | library, AI tools, 0.7 |
 | [ChrisvanChip/flowsavvy-linear](https://github.com/ChrisvanChip/flowsavvy-linear) | 10 | Low confidence (app, 0.70) | app, Business, 0.7 |
 | [ethanolivertroy/open-ctrl-tools](https://github.com/ethanolivertroy/open-ctrl-tools) | 10 | Low confidence (demo, 0.70) | demo, Developer tools, 0.7 |
+| [GeeIHadAGoodTime/ViolaWake](https://github.com/GeeIHadAGoodTime/ViolaWake) | 10 | Licence GitHub couldn’t identify (NOASSERTION) | library, AI tools, 0.9 |
 | [martimlobao/regybox](https://github.com/martimlobao/regybox) | 10 | Low confidence (app, 0.75) | app, Personal, 0.75 |
 | [mkpoli/gmail-mcp](https://github.com/mkpoli/gmail-mcp) | 10 | Low confidence (app, 0.70) | app, AI tools, 0.7 |
 | [nattadasu/miribyou](https://github.com/nattadasu/miribyou) | 10 | Low confidence (app, 0.60) | app, Developer tools, 0.6 |
@@ -219,7 +221,6 @@ Decide in `data/overrides.json`, e.g. `"owner/repo": { "status": "listed", "cate
 | [acoyfellow/inbox.dog](https://github.com/acoyfellow/inbox.dog) | 9 | Low confidence (library, 0.55) | library, Auth & security, 0.55 |
 | [begonia599/STWorkers](https://github.com/begonia599/STWorkers) | 9 | Low confidence (app, 0.60) | app, AI tools, 0.6 |
 | [eckoln/cfmail](https://github.com/eckoln/cfmail) | 9 | Low confidence (app, 0.75) | app, Email, 0.75 |
-| [GeeIHadAGoodTime/ViolaWake](https://github.com/GeeIHadAGoodTime/ViolaWake) | 9 | Licence GitHub couldn’t identify (NOASSERTION) | library, AI tools, 0.9 |
 | [klehmann/MindooDB](https://github.com/klehmann/MindooDB) | 9 | Licence GitHub couldn’t identify (NOASSERTION) | library, Developer tools, 0.92 |
 | [liixing/tmdb-image-worker](https://github.com/liixing/tmdb-image-worker) | 9 | Low confidence (library, 0.70) | library, Files & storage, 0.7 |
 | [LXC-9349/pjfun-blog](https://github.com/LXC-9349/pjfun-blog) | 9 | Low confidence (app, 0.65) | app, CMS & docs, 0.65 |
@@ -286,6 +287,7 @@ Decide in `data/overrides.json`, e.g. `"owner/repo": { "status": "listed", "cate
 | [piscis/fritzbox-cloudflare-dyndns-vercel](https://github.com/piscis/fritzbox-cloudflare-dyndns-vercel) | 4 | Low confidence (app, 0.75) | app, Remote access, 0.75 |
 | [pocc/twilight-zone](https://github.com/pocc/twilight-zone) | 4 | Low confidence (app, 0.75) | app, Developer tools, 0.75 |
 | [simrankumari24/Puppeterr](https://github.com/simrankumari24/Puppeterr) | 4 | Licence GitHub couldn’t identify (NOASSERTION) | demo, AI agents, 0.9 |
+| [Tiberriver256/kinloom](https://github.com/Tiberriver256/kinloom) | 4 | Low confidence (app, 0.75) | app, Personal, 0.75 |
 | [Yuch3nE/dns-reverse-cf-worker](https://github.com/Yuch3nE/dns-reverse-cf-worker) | 4 | Low confidence (app, 0.60) | app, Auth & security, 0.6 |
 | [zaniluca/api-ping-4-gitlab](https://github.com/zaniluca/api-ping-4-gitlab) | 4 | Low confidence (library, 0.75) | library, Notifications, 0.75 |
 | [Arkazzae/Stellarr](https://github.com/Arkazzae/Stellarr) | 3 | Low confidence (app, 0.85) | app, Chat & realtime, 0.85 |
@@ -310,7 +312,6 @@ Decide in `data/overrides.json`, e.g. `"owner/repo": { "status": "listed", "cate
 | [nota9x/StarryBio](https://github.com/nota9x/StarryBio) | 3 | Low confidence (starter, 0.70) | starter, Personal, 0.7 |
 | [raclen/issue-blog](https://github.com/raclen/issue-blog) | 3 | Low confidence (starter, 0.72) | starter, CMS & docs, 0.72 |
 | [sarequl/datagoat](https://github.com/sarequl/datagoat) | 3 | Low confidence (app, 0.90) | app, Analytics, 0.9 |
-| [Tiberriver256/kinloom](https://github.com/Tiberriver256/kinloom) | 3 | Low confidence (app, 0.75) | app, Personal, 0.75 |
 | [Tresillo2017/zephyron](https://github.com/Tresillo2017/zephyron) | 3 | Low confidence (app, 0.75) | app, Files & storage, 0.75 |
 | [Vauth/somnium](https://github.com/Vauth/somnium) | 3 | Low confidence (app, 0.60) | app, AI tools, 0.6 |
 | [Bangkah/Bangk-Shield](https://github.com/Bangkah/Bangk-Shield) |  | Not read yet |  |
@@ -319,7 +320,6 @@ Decide in `data/overrides.json`, e.g. `"owner/repo": { "status": "listed", "cate
 | [team2027/track](https://github.com/team2027/track) |  | Not read yet |  |
 | [sunshine-1dev/sms-sync](https://github.com/sunshine-1dev/sms-sync) |  | Not read yet |  |
 | [farhandigital/getip](https://github.com/farhandigital/getip) |  | Not read yet |  |
-| [tuhinpal/imdb-api](https://github.com/tuhinpal/imdb-api) |  | Not read yet |  |
 | [noxenys/temp-mail](https://github.com/noxenys/temp-mail) |  | Not read yet |  |
 | [zankhq/astros](https://github.com/zankhq/astros) |  | Not read yet |  |
 | [IRNova/Nova-Proxy](https://github.com/IRNova/Nova-Proxy) |  | Not read yet |  |
