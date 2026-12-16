@@ -38,7 +38,7 @@ Score: `10 × log10(stars + 1) − min(daysSinceLastPush, 120) / 12 + (hasReleas
 ## The site
 
 - **Pre-rendered HTML for every page:** home (top 100), one page per app, per category and per "X alternatives" group, plus credits. Search engines and answer engines get full content without running JavaScript.
-- **Only pages worth indexing are indexed:** an app page is indexable when the app has at least 50 stars, a commit in the last 180 days, a real description, and either a product it replaces or bindings (`scripts/lib/quality.js`). The rest stay live and linked but carry `noindex, follow` and are left out of `sitemap.xml`. "X alternatives" hubs are indexed from 3 apps up. Indexable app pages add what each Cloudflare product includes on the Workers Free plan (numbers in `scripts/lib/cloudflare-free.js`, with sources), deploy steps, the licence in one line and similar indexable apps; hubs add a comparison table, and category pages a short summary.
+- **Every listed app page is indexed** and in `sitemap.xml`; `"index": false` in `data/overrides.json` keeps one out (`noindex, follow`, still live and linked). Every "X alternatives" hub (2+ apps) is indexed. Indexable app pages add what each Cloudflare product includes on the Workers Free plan (numbers in `scripts/lib/cloudflare-free.js`, with sources), deploy steps, the licence in one line and similar indexable apps; hubs add a comparison table, and category pages a short summary.
 - **Old URLs keep working:** `data/slugs.json` remembers every slug ever published. When an app is renamed or leaves the catalog, the build writes a 301 in `dist/_redirects`, to the app's new page or to its category.
 - **Structured data:** `Organization`, `WebSite`, `ItemList`, `BreadcrumbList`, `FAQPage` and `WebApplication` JSON-LD. Every app, category and alternatives page carries a visible FAQ written for answer engines.
 - **For AI assistants:** [`/llms.txt`](https://openflarestack.com/llms.txt) ([llmstxt.org](https://llmstxt.org) format), `/llms-full.txt` with the whole catalog, and a Markdown copy of every app, category and alternatives page (`/apps/<slug>.md`, `/category/<slug>.md`, `/alternatives/<slug>.md`). Every app's modal has "Copy Markdown" for pasting into an LLM. `robots.txt` welcomes search and AI crawlers by name.
@@ -109,7 +109,7 @@ Open `data/review.md`, then record decisions in `data/overrides.json`:
 }
 ```
 
-Overrides can also set `name`, `description`, `bindings` and `deploy_url`. `"index": true` or `"index": false` forces an app page into or out of search indexing (and the sitemap), whatever the quality rule says; the build reads it directly.
+Overrides can also set `name`, `description`, `bindings` and `deploy_url`. `"index": false` keeps an app page out of search indexing and the sitemap (every other listed app is indexed); the build reads it directly.
 
 ## Setup
 

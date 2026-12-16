@@ -46,8 +46,8 @@ Environment variables are listed in `.env.example`.
   `layout()`. Don't bypass them.
 - Slugs are stable forever once assigned (`scripts/stages/publish.js`), including through repo renames.
   Never rename existing slugs; a slug that leaves the catalog gets a 301 from `data/slugs.json`.
-- Only app pages that pass `scripts/lib/quality.js` are indexable and in the sitemap; the rest get
-  `noindex, follow` and stay unchanged. Facts on pages come from catalog data or `cloudflare-free.js`
+- Every listed app page is indexable and in the sitemap, unless `data/overrides.json` sets `index: false`
+  (`scripts/lib/quality.js`); those get `noindex, follow` and stay unchanged. Facts on pages come from catalog data or `cloudflare-free.js`
   (official Cloudflare numbers with sources and a checked date); never write prose about an app.
 - Markdown, `llms.txt` and JSON outputs are text, not HTML; they are served with explicit
   `Content-Type` and `nosniff` from `_headers`.

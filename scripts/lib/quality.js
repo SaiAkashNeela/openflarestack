@@ -1,31 +1,16 @@
-// Which app pages we ask search engines to index. Every app keeps its page, its links and its place
-// in the catalog; pages below the bar only get `noindex, follow` and stay out of sitemap.xml, so
-// search engines see a smaller set of pages that each have something to say.
-//
-// The rule is deterministic and uses only catalog data, so it re-runs every night as stars and
-// commits change. With the catalog of 2026-12-15 it keeps 164 of 484 app pages indexable.
+// Which app pages we ask search engines to index: every listed app, unless data/overrides.json sets
+// `index: false` for it. A trimmed rule (stars, recent commits) was tried on 2026-12-16 and dropped the
+// same day: it hid 23 of the 45 app pages that had Google clicks and pages people read for 10+ minutes.
+// Long-tail app pages are what people search for, so they all stay in.
 
-export const QUALITY = {
-  minStars: 50, // people other than the author use it
-  maxIdleDays: 180, // a commit in the last six months
-  minDescription: 20, // a real one-line description, not a stub
-};
+// An "alternatives to X" hub is indexable when at least this many apps replace X (every hub page has 2+).
+export const MIN_HUB_APPS = 2;
 
-// An "alternatives to X" hub is indexable when at least this many apps replace X.
-export const MIN_HUB_APPS = 3;
-
-// Returns [indexable, reason]. `override` is data/overrides.json's `index` for the repo: true or false
-// forces the answer either way; anything else lets the rule decide.
+// Returns [indexable, reason]. `override` is data/overrides.json's `index` for the repo: false keeps the
+// page out of search (still live and linked); anything else indexes it.
 export function indexDecision(a, now, override) {
-  if (override === true) return [true, 'forced in by overrides.json'];
   if (override === false) return [false, 'forced out by overrides.json'];
-  const idle = (now - Date.parse(a.pushed_at)) / 864e5;
-  if (!((a.stars || 0) >= QUALITY.minStars)) return [false, `fewer than ${QUALITY.minStars} stars`];
-  if (!(idle <= QUALITY.maxIdleDays)) return [false, `no commit in ${QUALITY.maxIdleDays} days`];
-  if (String(a.description || '').trim().length < QUALITY.minDescription) return [false, 'no real description'];
-  // Something to say beyond the GitHub blurb: the product it replaces, or what it sets up on Cloudflare.
-  if (!a.replaces && !(a.bindings || []).length) return [false, 'no alternative-to and no bindings'];
-  return [true, 'meets the bar'];
+  return [true, override === true ? 'forced in by overrides.json' : 'listed'];
 }
 
 // Up to n other indexable apps worth linking from an app page: the ones that replace the same

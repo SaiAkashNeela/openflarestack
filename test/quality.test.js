@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { indexDecision, similarApps, licenceLine, QUALITY } from '../scripts/lib/quality.js';
+import { indexDecision, similarApps, licenceLine } from '../scripts/lib/quality.js';
 import { planFit, FREE_PLAN } from '../scripts/lib/cloudflare-free.js';
 import { BINDINGS } from '../lib/bindings.js';
 import { redirectRules, redirectsFile, updateSlugHistory } from '../scripts/lib/redirects.js';
@@ -10,24 +10,15 @@ const NOW = Date.parse('2026-12-15T00:00:00Z');
 const day = (n) => new Date(NOW - n * 864e5).toISOString();
 const good = { stars: 120, pushed_at: day(10), description: 'A real description of the app.', replaces: 'Notion', bindings: [] };
 
-test('indexDecision: an app that clears every bar is indexable', () => {
+test('indexDecision: every listed app is indexable, whatever its stars, age or description', () => {
   assert.equal(indexDecision(good, NOW)[0], true);
-  assert.equal(indexDecision({ ...good, replaces: null, bindings: ['D1'] }, NOW)[0], true);
+  assert.equal(indexDecision({ ...good, stars: 0, pushed_at: day(900), description: '', replaces: null, bindings: [] }, NOW)[0], true);
 });
 
-test('indexDecision: each threshold on its own keeps a page out', () => {
-  assert.equal(indexDecision({ ...good, stars: QUALITY.minStars - 1 }, NOW)[0], false);
-  assert.equal(indexDecision({ ...good, stars: QUALITY.minStars }, NOW)[0], true);
-  assert.equal(indexDecision({ ...good, pushed_at: day(QUALITY.maxIdleDays + 1) }, NOW)[0], false);
-  assert.equal(indexDecision({ ...good, pushed_at: 'not a date' }, NOW)[0], false);
-  assert.equal(indexDecision({ ...good, description: 'Short' }, NOW)[0], false);
-  assert.equal(indexDecision({ ...good, replaces: null, bindings: [] }, NOW)[0], false);
-});
-
-test('indexDecision: overrides.json index true/false wins either way, anything else is ignored', () => {
-  assert.equal(indexDecision({ ...good, stars: 0 }, NOW, true)[0], true);
+test('indexDecision: overrides.json index false keeps a page out; true or anything else indexes it', () => {
   assert.equal(indexDecision(good, NOW, false)[0], false);
-  assert.equal(indexDecision({ ...good, stars: 0 }, NOW, 'yes')[0], false);
+  assert.equal(indexDecision({ ...good, stars: 0 }, NOW, true)[0], true);
+  assert.equal(indexDecision({ ...good, stars: 0 }, NOW, 'yes')[0], true);
 });
 
 test('similarApps: only indexable apps, same product first, then same category, never itself', () => {

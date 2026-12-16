@@ -30,7 +30,7 @@ function buildFixture() {
   const dir = mkdtempSync(join(tmpdir(), 'ofs-escape-'));
   const apps = [app(0), app(1), app(2, { replaces: `Mailchimp 1 ${XSS}` }), app(3, { repo: `owner3/x${QUOTE}`, deploy_url: null }),
     app(4, { name: 'Long', replaces: 'A very long product name that goes on', description: 'An app whose description from the README keeps going and going well past what a search result will ever show, so the page has to shorten it for the meta tags without cutting words.' }),
-    // Below the quality bar (few stars): noindex, out of the sitemap.
+    // Few stars: still indexed (every listed app is).
     app(5, { stars: 3, replaces: `Notion ${XSS}` }),
     // Forced in and out by overrides.json, whatever the rule says.
     app(6, { stars: 1, replaces: `Notion ${XSS}`, bindings: ['D1', 'DO', 'Em'], config_file: `wrangler.toml${XSS}`, deploy_url: null, first_seen: `2026${XSS}`, latest_release: { tag: `v2${XSS}`, published_at: `2026${XSS}` } }),
@@ -126,12 +126,12 @@ const page = (p) => readFileSync(join(fx.out, p, 'index.html'), 'utf8');
 const robots = (html) => html.match(/<meta name="robots" content="([^"]*)">/)[1];
 const sitemapPaths = () => [...readFileSync(join(fx.out, 'sitemap.xml'), 'utf8').matchAll(/<loc>https:\/\/[^/]+([^<]*)<\/loc>/g)].map((m) => m[1]);
 
-test('app pages below the quality bar are noindex, follow and left out of the sitemap, but still built', () => {
-  assert.equal(robots(page('apps/app5')), 'noindex, follow');
+test('every listed app page is indexed and in the sitemap, low stars included', () => {
+  assert.match(robots(page('apps/app5')), /^index, follow/);
   assert.match(robots(page('apps/app0')), /^index, follow/);
   const paths = sitemapPaths();
   assert.ok(paths.includes('/apps/app0/'));
-  assert.ok(!paths.includes('/apps/app5/'));
+  assert.ok(paths.includes('/apps/app5/'));
   for (const p of paths) assert.match(robots(page(p.slice(1))), /^index/, `${p} is in the sitemap but noindex`);
 });
 
@@ -148,7 +148,7 @@ test('indexable app pages get the derived sections; noindex pages stay as they w
   assert.match(rich, /Free plan: 5 million rows read/);
   assert.match(rich, /only send to verified destination addresses/);
   assert.match(rich, /npx wrangler d1 create/);
-  const plain = page('apps/app5');
+  const plain = page('apps/app7');
   for (const h of ['What it uses on Cloudflare', 'How to deploy', 'Similar apps', 'Free plan: ']) assert.ok(!plain.includes(h), h);
 });
 
@@ -161,7 +161,7 @@ test('"Similar apps" on indexable pages only links to indexable pages', () => {
   }
 });
 
-test('alternatives hubs: three or more apps are indexed with a comparison table, two stay up as noindex', () => {
+test('alternatives hubs: every hub (two or more apps) is indexed with a comparison table', () => {
   const alts = readdirSync(join(fx.out, 'alternatives')).filter((n) => statSync(join(fx.out, 'alternatives', n)).isDirectory());
   const notion = alts.find((n) => n.startsWith('notion'));
   assert.ok(notion, alts.join(','));
@@ -169,8 +169,8 @@ test('alternatives hubs: three or more apps are indexed with a comparison table,
   assert.match(page(`alternatives/${notion}`), /<table class="cmp">/);
   assert.ok(sitemapPaths().includes(`/alternatives/${notion}/`));
   const two = alts.find((n) => n.startsWith('mailchimp-1'));
-  assert.equal(robots(page(`alternatives/${two}`)), 'noindex, follow');
-  assert.ok(!sitemapPaths().includes(`/alternatives/${two}/`));
+  assert.match(robots(page(`alternatives/${two}`)), /^index/);
+  assert.ok(sitemapPaths().includes(`/alternatives/${two}/`));
   assert.match(page('category/email'), /What these apps need on Cloudflare/);
   assert.ok(page('category/email').includes(`href="/alternatives/${notion}/"`), 'category links to its hub');
 });
@@ -189,6 +189,6 @@ test('the JSON API says which app pages are indexable', () => {
   const all = JSON.parse(readFileSync(join(fx.out, 'api', 'v1', 'apps.json'), 'utf8'));
   const by = Object.fromEntries(all.apps.map((a) => [a.slug, a.indexable]));
   assert.equal(by.app0, true);
-  assert.equal(by.app5, false);
+  assert.equal(by.app5, true);
   assert.equal(by.app7, false);
 });

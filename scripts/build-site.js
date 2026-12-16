@@ -479,7 +479,7 @@ function appTitle(a) {
 }
 
 function appPage(a) {
-  // Pages below the quality bar (scripts/lib/quality.js) stay exactly as they were, only with noindex.
+  // Pages forced out by overrides.json (scripts/lib/quality.js) stay exactly as they were, only with noindex.
   const rich = a.indexable;
   const d = appDetail(a, total, { now, headingTag: 'h1', idPrefix: 'page', bindingNote: rich ? freeNote : null });
   const related = rich ? similarApps(a, apps) : apps.filter((x) => x.category === a.category && x.repo !== a.repo).slice(0, 6);
@@ -848,7 +848,7 @@ function sitemap() {
   const urls = [['/', built], ['/alternatives/', built], ['/api/', built], ['/credits/', built],
     ...catalog.categories.map((c) => [catPath(c.name), built]),
     ...ALTS.filter(hubIndexable).map((x) => [altPath(x), built]),
-    // Only pages that meet the quality bar; the rest are noindex and stay out (scripts/lib/quality.js).
+    // Every indexable page; pages forced out by overrides.json are noindex and stay out (scripts/lib/quality.js).
     ...indexed.map((a) => [appPath(a), String(a.pushed_at).slice(0, 10)])];
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `  <url><loc>${SITE_URL}${u}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
   // Search engines and AI crawlers are all welcome: being cited by answer engines is the point.
