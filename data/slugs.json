@@ -175,6 +175,10 @@
     "repo": "standardagents/brolly",
     "category": "Analytics"
   },
+  "bugsnap": {
+    "repo": "karancdev/bugsnap",
+    "category": "Developer tools"
+  },
   "burrow": {
     "repo": "Open-Source-Solution-Cafe/Burrow",
     "category": "Notes"
@@ -1158,6 +1162,10 @@
   "multi-agent-account-manager": {
     "repo": "ldjx7/multi-agent-account-manager",
     "category": "AI tools"
+  },
+  "muse-task-coordinator": {
+    "repo": "jimu2000/muse-task-coordinator",
+    "category": "AI agents"
   },
   "nabiz": {
     "repo": "productdevbook/nabiz",
