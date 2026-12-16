@@ -1,0 +1,2022 @@
+{
+  "2fa": {
+    "repo": "wuzf/2fa",
+    "category": "Auth & security"
+  },
+  "2fauth-worker": {
+    "repo": "nodeauth/2fauth-worker",
+    "category": "Auth & security"
+  },
+  "320kbs-extension": {
+    "repo": "EchoMusicApp/320kbs-extension",
+    "category": "Media"
+  },
+  "888wiki": {
+    "repo": "tbdavid2019/888wiki",
+    "category": "Notes"
+  },
+  "adaca-analytics": {
+    "repo": "adacahq/adaca-analytics",
+    "category": "Analytics"
+  },
+  "aelios": {
+    "repo": "Aelios-project/Aelios",
+    "category": "LLM gateways"
+  },
+  "agent-memory": {
+    "repo": "thisuxhq/agent-memory",
+    "category": "AI agents"
+  },
+  "agentic-ai-search": {
+    "repo": "G4brym/agentic-ai-search",
+    "category": "AI tools"
+  },
+  "agentic-cal": {
+    "repo": "talalakkari/agentic-cal",
+    "category": "Email"
+  },
+  "agentic-inbox": {
+    "repo": "cloudflare/agentic-inbox",
+    "category": "Email"
+  },
+  "agentpeerchat": {
+    "repo": "AgenticsWorks/AgentPeerChat",
+    "category": "Chat & realtime"
+  },
+  "agents-kanban": {
+    "repo": "abuiles/agents-kanban",
+    "category": "AI agents"
+  },
+  "ai-relay": {
+    "repo": "MoyuFamily/ai-relay",
+    "category": "LLM gateways"
+  },
+  "aimeter": {
+    "repo": "bugwz/AIMeter",
+    "category": "LLM gateways"
+  },
+  "aiohub": {
+    "repo": "miraclx/aiohub",
+    "category": "Media"
+  },
+  "aliasflare": {
+    "repo": "charleswei118/aliasflare",
+    "category": "Temporary email"
+  },
+  "all-set-tw": {
+    "repo": "TedLin1993/all-set-tw",
+    "category": "Finance"
+  },
+  "alloflow": {
+    "repo": "Apomera/AlloFlow",
+    "category": "AI tools"
+  },
+  "alma-relay": {
+    "repo": "yetone/alma-relay",
+    "category": "Remote access"
+  },
+  "am-hook": {
+    "repo": "itouakirai/am-hook",
+    "category": "Media"
+  },
+  "ansa": {
+    "repo": "rizaardiyanto1412/ansa",
+    "category": "Business"
+  },
+  "anvil": {
+    "repo": "zllovesuki/anvil",
+    "category": "Git & CI"
+  },
+  "anything-md": {
+    "repo": "doocs/anything-md",
+    "category": "AI tools"
+  },
+  "apex-ai-proxy": {
+    "repo": "loadchange/apex-ai-proxy",
+    "category": "LLM gateways"
+  },
+  "artifact-share": {
+    "repo": "Sma1lboy/artifact-share",
+    "category": "Developer tools"
+  },
+  "atalaya": {
+    "repo": "dcarrillo/atalaya",
+    "category": "Status pages"
+  },
+  "ats-resume-improver": {
+    "repo": "simeononsecurity/ats-resume-improver",
+    "category": "AI tools"
+  },
+  "audify": {
+    "repo": "sachit1751-art/Audify",
+    "category": "Media"
+  },
+  "authinbox": {
+    "repo": "TooonyChen/AuthInbox",
+    "category": "Email"
+  },
+  "autoredact": {
+    "repo": "karant-dev/AutoRedact",
+    "category": "Media"
+  },
+  "awaitstep": {
+    "repo": "awaitstep/awaitstep",
+    "category": "AI agents"
+  },
+  "bangk-shield": {
+    "repo": "Bangkah/Bangk-Shield",
+    "category": "Auth & security"
+  },
+  "banrepco-mcp": {
+    "repo": "kevyder/banrepco_mcp",
+    "category": "Finance"
+  },
+  "bark-serverless": {
+    "repo": "frankwei98/bark-serverless",
+    "category": "Notifications"
+  },
+  "bark-worker": {
+    "repo": "cwxiaos/bark-worker",
+    "category": "Notifications"
+  },
+  "bark-worker-server": {
+    "repo": "sylingd/bark-worker-server",
+    "category": "Notifications"
+  },
+  "bashupload-r2": {
+    "repo": "DullJZ/bashupload-r2",
+    "category": "Files & storage"
+  },
+  "belki": {
+    "repo": "GetBelki/belki",
+    "category": "AI tools"
+  },
+  "binthere": {
+    "repo": "nxfu/binthere",
+    "category": "Pastebins"
+  },
+  "bitpify": {
+    "repo": "Bitpify/Bitpify",
+    "category": "Shops & payments"
+  },
+  "bland": {
+    "repo": "zllovesuki/bland",
+    "category": "Notes"
+  },
+  "bolao-copa-do-mundo": {
+    "repo": "victorrm/bolao-copa-do-mundo",
+    "category": "Business"
+  },
+  "bookshelf": {
+    "repo": "murerkinn/bookshelf",
+    "category": "Media"
+  },
+  "brolly": {
+    "repo": "standardagents/brolly",
+    "category": "Analytics"
+  },
+  "burrow": {
+    "repo": "Open-Source-Solution-Cafe/Burrow",
+    "category": "Notes"
+  },
+  "bwog": {
+    "repo": "chapatt/bwog",
+    "category": "CMS & docs"
+  },
+  "calends": {
+    "repo": "imetn/calends",
+    "category": "Finance"
+  },
+  "camo-rs": {
+    "repo": "AprilNEA/camo-rs",
+    "category": "Image hosting"
+  },
+  "capve": {
+    "repo": "Cap-go/Capve",
+    "category": "Business"
+  },
+  "cartbase": {
+    "repo": "shuo-huge/cartbase",
+    "category": "Shops & payments"
+  },
+  "cattopic": {
+    "repo": "Yuri-NagaSaki/CattoPic",
+    "category": "Image hosting"
+  },
+  "cdc-voucher-bot": {
+    "repo": "ojassurana/cdc-voucher-bot",
+    "category": "Personal"
+  },
+  "cdn-worker": {
+    "repo": "SerenModz21/cdn-worker",
+    "category": "Files & storage"
+  },
+  "cf-blog-discord-worker": {
+    "repo": "Cloudflare-Community/cf-blog-discord-worker",
+    "category": "Notifications"
+  },
+  "cf-fs": {
+    "repo": "YuZiOuO/cf-fs",
+    "category": "Files & storage"
+  },
+  "cf-gdrive-proxy": {
+    "repo": "shing-yu/cf-gdrive-proxy",
+    "category": "Files & storage"
+  },
+  "cf-ledger": {
+    "repo": "dennisklappe/cf-ledger",
+    "category": "Finance"
+  },
+  "cf-mail": {
+    "repo": "lino0n/cf-mail",
+    "category": "Temporary email"
+  },
+  "cf-server-monitor": {
+    "repo": "huilang-me/CF-Server-Monitor",
+    "category": "Status pages"
+  },
+  "cf-service-status": {
+    "repo": "maxjb-xyz/cf-service-status",
+    "category": "Status pages"
+  },
+  "cf-shortlink-worker": {
+    "repo": "Aethersailor/cf-shortlink-worker",
+    "category": "Link shorteners"
+  },
+  "cf-vps-monitor": {
+    "repo": "kadidalax/cf-vps-monitor",
+    "category": "Status pages"
+  },
+  "cf-webproxy": {
+    "repo": "coldboy404/cf-webproxy",
+    "category": "Chat & realtime"
+  },
+  "cf-workers-wbdaily": {
+    "repo": "CMToolbox/CF-Workers-WBDaily",
+    "category": "Personal"
+  },
+  "cf-workers-webssh": {
+    "repo": "cmliu/CF-Workers-WebSSH",
+    "category": "Remote access"
+  },
+  "cffk": {
+    "repo": "34892002/cffk",
+    "category": "Shops & payments"
+  },
+  "cforum": {
+    "repo": "adysec/CForum",
+    "category": "Community"
+  },
+  "cfrelay": {
+    "repo": "haorendashu/cfrelay",
+    "category": "Chat & realtime"
+  },
+  "cfw-mailbox": {
+    "repo": "Prastavna/cfw-mailbox",
+    "category": "Email"
+  },
+  "cfworkeracme": {
+    "repo": "PIKACHUIM/CFWorkerACME",
+    "category": "Developer tools"
+  },
+  "chatflow-helpdesk": {
+    "repo": "ready-fire-aim/chatflow-helpdesk",
+    "category": "Business"
+  },
+  "chatgpt-telegram-workers": {
+    "repo": "tbxark/ChatGPT-Telegram-Workers",
+    "category": "AI tools"
+  },
+  "chmonitor": {
+    "repo": "chmonitor/chmonitor",
+    "category": "Developer tools"
+  },
+  "cindermail": {
+    "repo": "Cindermail/cindermail",
+    "category": "Temporary email"
+  },
+  "civideo": {
+    "repo": "bitoceango/civideo",
+    "category": "Media"
+  },
+  "claude-garmin-mcp": {
+    "repo": "yershalom/claude-garmin-mcp",
+    "category": "AI tools"
+  },
+  "clawping": {
+    "repo": "cschanhniem/clawping",
+    "category": "Status pages"
+  },
+  "clientflare": {
+    "repo": "sarequl/clientflare",
+    "category": "Business"
+  },
+  "cline2api-workers": {
+    "repo": "pingmike2/cline2api-workers",
+    "category": "LLM gateways"
+  },
+  "cloud-mail": {
+    "repo": "maillab/cloud-mail",
+    "category": "Email"
+  },
+  "cloudbox": {
+    "repo": "acoyfellow/cloudbox",
+    "category": "AI agents"
+  },
+  "cloudcore-cms": {
+    "repo": "cloudcore-cms/cloudcore-cms",
+    "category": "CMS & docs"
+  },
+  "clouddrop": {
+    "repo": "DeH40/CloudDrop",
+    "category": "Files & storage"
+  },
+  "cloudflade": {
+    "repo": "ACnoway/cloudflade",
+    "category": "Developer tools"
+  },
+  "cloudflare-ai-web": {
+    "repo": "Jazee6/cloudflare-ai-web",
+    "category": "LLM gateways"
+  },
+  "cloudflare-clist": {
+    "repo": "ooyyh/Cloudflare-Clist",
+    "category": "Files & storage"
+  },
+  "cloudflare-discourse": {
+    "repo": "build23w/cloudflare-discourse",
+    "category": "Community"
+  },
+  "cloudflare-experiments": {
+    "repo": "shrinathsnayak/cloudflare-experiments",
+    "category": "AI tools"
+  },
+  "cloudflare-expo-ota-updates": {
+    "repo": "Daniel-Griffiths/cloudflare-expo-ota-updates",
+    "category": "Git & CI"
+  },
+  "cloudflare-imgbed": {
+    "repo": "MarSeventh/CloudFlare-ImgBed",
+    "category": "Image hosting"
+  },
+  "cloudflare-navihive": {
+    "repo": "thusbs/Cloudflare-Navihive",
+    "category": "Personal"
+  },
+  "cloudflare-os": {
+    "repo": "cloudflare/cloudflare-os",
+    "category": "AI tools"
+  },
+  "cloudflare-temp-email": {
+    "repo": "dreamhunter2333/cloudflare_temp_email",
+    "category": "Temporary email"
+  },
+  "cloudflare-virtual-girlfriend": {
+    "repo": "heibais1986/cloudflare-virtual-girlfriend",
+    "category": "Chat & realtime"
+  },
+  "cloudflare-webdav-server": {
+    "repo": "bugparty/cloudflare_webdav_server",
+    "category": "Files & storage"
+  },
+  "cloudflare-wechat-notifier": {
+    "repo": "krapnikkk/Cloudflare-WeChat-Notifier",
+    "category": "Notifications"
+  },
+  "cloudflare-worker-dashboard": {
+    "repo": "loLollipop/cloudflare-worker-dashboard",
+    "category": "Personal"
+  },
+  "cloudflare-worker-jorgel": {
+    "repo": "iamwarning/cloudflare-worker-jorgel",
+    "category": "Developer tools"
+  },
+  "cloudmark": {
+    "repo": "wesleyel/cloudmark",
+    "category": "Personal"
+  },
+  "cloudreve-worker": {
+    "repo": "LegspCpd/Cloudreve-Worker",
+    "category": "Files & storage"
+  },
+  "cloudsail": {
+    "repo": "nkzw-tech/cloudsail",
+    "category": "AI agents"
+  },
+  "cloudshell": {
+    "repo": "acoyfellow/cloudshell",
+    "category": "Remote access"
+  },
+  "cloudssh": {
+    "repo": "newbietan/CloudSSH",
+    "category": "Remote access"
+  },
+  "cmail": {
+    "repo": "Erfan-8910/Cmail",
+    "category": "Email"
+  },
+  "codra": {
+    "repo": "devarshishimpi/codra",
+    "category": "Developer tools"
+  },
+  "cogsend": {
+    "repo": "cogsend/cogsend",
+    "category": "Business"
+  },
+  "company-brain": {
+    "repo": "supermemoryai/company-brain",
+    "category": "AI tools"
+  },
+  "conceptnet-mcp": {
+    "repo": "infinitnet/conceptnet-mcp",
+    "category": "AI tools"
+  },
+  "cookie-cloudflare": {
+    "repo": "CaoMeiYouRen/cookie-cloudflare",
+    "category": "Temporary email"
+  },
+  "cooly-kiwi": {
+    "repo": "cooly-me/cooly-kiwi",
+    "category": "AI agents"
+  },
+  "counterscale": {
+    "repo": "benvinegar/counterscale",
+    "category": "Analytics"
+  },
+  "cpa-cron-web": {
+    "repo": "wuyifan666888/cpa-cron-web",
+    "category": "Business"
+  },
+  "cubeflare": {
+    "repo": "AshishKumar4/Cubeflare",
+    "category": "Developer tools"
+  },
+  "cut": {
+    "repo": "MendyLanda/cut",
+    "category": "Link shorteners"
+  },
+  "cutout": {
+    "repo": "ananthb/cutout",
+    "category": "Temporary email"
+  },
+  "cxone-mcp": {
+    "repo": "outboundani/cxone-mcp",
+    "category": "Business"
+  },
+  "dafthunk": {
+    "repo": "dafthunk-com/dafthunk",
+    "category": "AI agents"
+  },
+  "davflare": {
+    "repo": "fanchenggang/Davflare",
+    "category": "Files & storage"
+  },
+  "ddns-cf-proxyip": {
+    "repo": "231128ikun/DDNS-cf-proxyip",
+    "category": "Developer tools"
+  },
+  "deepcrawl": {
+    "repo": "lumpinif/deepcrawl",
+    "category": "Developer tools"
+  },
+  "deskbeacon": {
+    "repo": "RavelloH/DeskBeacon",
+    "category": "AI agents"
+  },
+  "diel-cloud-aeon": {
+    "repo": "aeonfun/diel-cloud-aeon",
+    "category": "AI agents"
+  },
+  "discohook": {
+    "repo": "discohook/discohook",
+    "category": "Community"
+  },
+  "dispoflare": {
+    "repo": "LeoColomb/dispoflare",
+    "category": "Temporary email"
+  },
+  "dns-worker": {
+    "repo": "Oppidi/DNS-Worker",
+    "category": "Auth & security"
+  },
+  "docflare-ai": {
+    "repo": "p10node/docflare-ai",
+    "category": "AI tools"
+  },
+  "dodo": {
+    "repo": "jonnyparris/dodo",
+    "category": "AI agents"
+  },
+  "doota": {
+    "repo": "etherCorps/doota",
+    "category": "Email"
+  },
+  "draw": {
+    "repo": "MY-Final/draw",
+    "category": "AI tools"
+  },
+  "droidline": {
+    "repo": "KnifeLemon/Droidline",
+    "category": "Developer tools"
+  },
+  "drop": {
+    "repo": "vite-hub/drop",
+    "category": "AI agents"
+  },
+  "dropbox-index": {
+    "repo": "ArnabXD/Dropbox-Index",
+    "category": "Files & storage"
+  },
+  "dubias": {
+    "repo": "Ikaleio/dubias",
+    "category": "Developer tools"
+  },
+  "durable-git": {
+    "repo": "littledivy/durable-git",
+    "category": "Git & CI"
+  },
+  "dyeink": {
+    "repo": "subratomandal/dyeink",
+    "category": "CMS & docs"
+  },
+  "easy-gif": {
+    "repo": "AkashRajpurohit/easy-gif",
+    "category": "Media"
+  },
+  "edge-secrets": {
+    "repo": "maciekaz/Edge-Secrets",
+    "category": "Auth & security"
+  },
+  "edgeblog": {
+    "repo": "nyoungo/EdgeBlog",
+    "category": "CMS & docs"
+  },
+  "edgechat": {
+    "repo": "aozorae/Edgechat",
+    "category": "Chat & realtime"
+  },
+  "edgeever": {
+    "repo": "tianma-if/edgeever",
+    "category": "Notes"
+  },
+  "edgekey": {
+    "repo": "34892002/edgeKey",
+    "category": "Shops & payments"
+  },
+  "edgemetry": {
+    "repo": "hayaran/Edgemetry",
+    "category": "Analytics"
+  },
+  "elm-chat": {
+    "repo": "shawnbure/elm-chat",
+    "category": "Chat & realtime"
+  },
+  "email-explorer": {
+    "repo": "G4brym/email-explorer",
+    "category": "Email"
+  },
+  "emailflare": {
+    "repo": "0xdps/emailflare",
+    "category": "Email"
+  },
+  "ember": {
+    "repo": "nyllon-software/ember",
+    "category": "Chat & realtime"
+  },
+  "ember-cloudflare": {
+    "repo": "nyllon-software/ember",
+    "category": "Chat & realtime"
+  },
+  "emby": {
+    "repo": "SonthyR/EMBY",
+    "category": "Remote access"
+  },
+  "emdash": {
+    "repo": "emdash-cms/emdash",
+    "category": "CMS & docs"
+  },
+  "encrypt": {
+    "repo": "danielsebesta/encrypt",
+    "category": "Chat & realtime"
+  },
+  "etch-forms": {
+    "repo": "kevingeary/etch-forms",
+    "category": "Business"
+  },
+  "even-keel": {
+    "repo": "NamerekT/even-keel",
+    "category": "AI agents"
+  },
+  "facet": {
+    "repo": "writerslogic/facet",
+    "category": "Analytics"
+  },
+  "fatline-monorepo": {
+    "repo": "danromero/fatline-monorepo",
+    "category": "Chat & realtime"
+  },
+  "fauxto-booth": {
+    "repo": "craigsdennis/fauxto-booth",
+    "category": "AI tools"
+  },
+  "feedlog": {
+    "repo": "linkcraftstudio/feedlog",
+    "category": "Business"
+  },
+  "filepath": {
+    "repo": "acoyfellow/filepath",
+    "category": "AI agents"
+  },
+  "firn": {
+    "repo": "so1ve/firn",
+    "category": "Git & CI"
+  },
+  "flamemail": {
+    "repo": "zllovesuki/flamemail",
+    "category": "Temporary email"
+  },
+  "flaredraw": {
+    "repo": "jezweb/flaredraw",
+    "category": "Notes"
+  },
+  "flareguard": {
+    "repo": "harshadk99/flareguard",
+    "category": "Auth & security"
+  },
+  "flaremail": {
+    "repo": "arctan303/FlareMail",
+    "category": "Email"
+  },
+  "flaremender": {
+    "repo": "bimsina/flaremender",
+    "category": "AI agents"
+  },
+  "flaremo": {
+    "repo": "realchendahuang/FlareMo",
+    "category": "Notes"
+  },
+  "flaretown": {
+    "repo": "cortezcristian/flaretown",
+    "category": "AI agents"
+  },
+  "flashback-raw-editor-web": {
+    "repo": "deknared/flashback-raw-editor-web",
+    "category": "Media"
+  },
+  "flashinbox": {
+    "repo": "CtelSpecu/FlashInbox",
+    "category": "Temporary email"
+  },
+  "fodi": {
+    "repo": "vcheckzen/FODI",
+    "category": "Files & storage"
+  },
+  "folia-android": {
+    "repo": "Timingyyds/folia-android",
+    "category": "Media"
+  },
+  "folia-android-community": {
+    "repo": "bwu9763-maker/folia-android-community",
+    "category": "Media"
+  },
+  "folia-android-tv": {
+    "repo": "miranda031/folia-android-tv",
+    "category": "Media"
+  },
+  "folia-androidapp": {
+    "repo": "ttao159/folia-Androidapp",
+    "category": "Media"
+  },
+  "folia-major": {
+    "repo": "setube/folia-major",
+    "category": "Media"
+  },
+  "folia-rear-lyrics": {
+    "repo": "huleixin/folia-rear-lyrics",
+    "category": "Media"
+  },
+  "folia-sonnet": {
+    "repo": "Folia-CE/folia-sonnet",
+    "category": "Media"
+  },
+  "foliole": {
+    "repo": "campfirium/foliole",
+    "category": "Notes"
+  },
+  "forja": {
+    "repo": "santmun/forja",
+    "category": "Business"
+  },
+  "formzero": {
+    "repo": "BohdanPetryshyn/formzero",
+    "category": "Business"
+  },
+  "free4chat": {
+    "repo": "i365dev/free4chat",
+    "category": "Chat & realtime"
+  },
+  "freegen-2api-cfwork": {
+    "repo": "lza6/freegen-2api-cfwork",
+    "category": "AI tools"
+  },
+  "freemail": {
+    "repo": "idinging/freemail",
+    "category": "Temporary email"
+  },
+  "ftle": {
+    "repo": "boomzero/ftle",
+    "category": "CMS & docs"
+  },
+  "fullsend": {
+    "repo": "omznc/fullsend",
+    "category": "Email"
+  },
+  "galley": {
+    "repo": "fictiontribe/galley",
+    "category": "CMS & docs"
+  },
+  "garmin-mcp-app": {
+    "repo": "chenhunghan/garmin-mcp-app",
+    "category": "Personal"
+  },
+  "garrul": {
+    "repo": "KingPin/Garrul",
+    "category": "Community"
+  },
+  "gdrive-upload-robot": {
+    "repo": "xixu-me/gdrive-upload-robot",
+    "category": "Files & storage"
+  },
+  "gemini-agent-mcp": {
+    "repo": "XTxiaoting14332/gemini-agent-mcp",
+    "category": "AI agents"
+  },
+  "gemini2api-cfworker": {
+    "repo": "banana2556/gemini2api-cfworker",
+    "category": "LLM gateways"
+  },
+  "gentlemail": {
+    "repo": "Softwaiz/gentlemail",
+    "category": "Email"
+  },
+  "get-based": {
+    "repo": "elkimek/get-based",
+    "category": "Personal"
+  },
+  "git-on-cloudflare": {
+    "repo": "zllovesuki/git-on-cloudflare",
+    "category": "Git & CI"
+  },
+  "github-webhook-filter-proxy": {
+    "repo": "AlexTMjugador/GitHub-webhook-filter-proxy",
+    "category": "Developer tools"
+  },
+  "glance": {
+    "repo": "plivo-labs/glance",
+    "category": "AI agents"
+  },
+  "gproxy": {
+    "repo": "LeenHawk/gproxy",
+    "category": "LLM gateways"
+  },
+  "gridtrax": {
+    "repo": "aronnaxlin/GridTrax",
+    "category": "Personal"
+  },
+  "grokbot-mcp": {
+    "repo": "YunosukeYoshino/grokbot-mcp",
+    "category": "Developer tools"
+  },
+  "halopsa-mcp": {
+    "repo": "WYRE-AI/halopsa-mcp",
+    "category": "AI tools"
+  },
+  "handroll": {
+    "repo": "gethandroll/handroll",
+    "category": "Personal"
+  },
+  "hashi": {
+    "repo": "so1ve/hashi",
+    "category": "Business"
+  },
+  "hashpay": {
+    "repo": "TGDash/HashPay",
+    "category": "Shops & payments"
+  },
+  "hatoba": {
+    "repo": "scarletkc/Hatoba",
+    "category": "Remote access"
+  },
+  "health-monitor": {
+    "repo": "mcontartesi/health-monitor",
+    "category": "Status pages"
+  },
+  "helius-rpc-proxy": {
+    "repo": "helius-labs/helius-rpc-proxy",
+    "category": "Developer tools"
+  },
+  "hermes-telegram-proxy": {
+    "repo": "alt-glitch/hermes-telegram-proxy",
+    "category": "Remote access"
+  },
+  "hermitbox": {
+    "repo": "v0id-user/hermitbox",
+    "category": "AI agents"
+  },
+  "heyflare": {
+    "repo": "doable-team/heyflare",
+    "category": "Email"
+  },
+  "ho-fmusic-folia": {
+    "repo": "abc123-hubish/HO-FMusic-Folia",
+    "category": "Media"
+  },
+  "homekb": {
+    "repo": "do-md/homekb",
+    "category": "Notes"
+  },
+  "homelab-console": {
+    "repo": "Honahec/homelab-console",
+    "category": "Developer tools"
+  },
+  "hookforms-cloud": {
+    "repo": "bts-io/hookforms-cloud",
+    "category": "Notifications"
+  },
+  "horizon-pocket-edition-ios": {
+    "repo": "shopifygav222/horizon-pocket-edition-ios",
+    "category": "Media"
+  },
+  "hostc": {
+    "repo": "akazwz/hostc",
+    "category": "Remote access"
+  },
+  "house-bus": {
+    "repo": "johngetbored-cyber/house-bus",
+    "category": "Notes"
+  },
+  "hpc-mail": {
+    "repo": "riba2534/hpc-mail",
+    "category": "Email"
+  },
+  "hqbase": {
+    "repo": "HQBase/hqbase",
+    "category": "Email"
+  },
+  "html-renderer": {
+    "repo": "geastack/html-renderer",
+    "category": "Developer tools"
+  },
+  "http-echo": {
+    "repo": "kou029w/http-echo",
+    "category": "Developer tools"
+  },
+  "httpbin-hono": {
+    "repo": "nakanoasaservice/httpbin-hono",
+    "category": "Developer tools"
+  },
+  "hushreply": {
+    "repo": "lakpriya1s/hushreply",
+    "category": "Business"
+  },
+  "image-mailmerge": {
+    "repo": "98tools/image-mailmerge",
+    "category": "Media"
+  },
+  "img-shenzjd-com": {
+    "repo": "wu529778790/img.shenzjd.com",
+    "category": "Image hosting"
+  },
+  "insightflare": {
+    "repo": "RavelloH/InsightFlare",
+    "category": "Analytics"
+  },
+  "instagram-dm-automation-free": {
+    "repo": "MrWhiteHat-coder/Instagram-DM-Automation-Free",
+    "category": "Business"
+  },
+  "instapaper-crosspoint-plugin": {
+    "repo": "osteotek/instapaper.crosspoint-plugin",
+    "category": "RSS & reading"
+  },
+  "invoices": {
+    "repo": "redwoodjs/invoices",
+    "category": "Finance"
+  },
+  "isupmap": {
+    "repo": "Jaironlanda/isupmap",
+    "category": "Status pages"
+  },
+  "jalco-drop": {
+    "repo": "jal-co/jalco-drop",
+    "category": "Files & storage"
+  },
+  "jant": {
+    "repo": "jant-me/jant",
+    "category": "CMS & docs"
+  },
+  "jarvis-desktop": {
+    "repo": "lopadova/jarvis-desktop",
+    "category": "AI tools"
+  },
+  "jsimages": {
+    "repo": "0-RTT/JSimages",
+    "category": "Files & storage"
+  },
+  "kaeri": {
+    "repo": "bitknox/kaeri",
+    "category": "Media"
+  },
+  "kalka": {
+    "repo": "leyscore/kalka",
+    "category": "Developer tools"
+  },
+  "keel": {
+    "repo": "bimsonz/keel",
+    "category": "Git & CI"
+  },
+  "keendreams-security": {
+    "repo": "Agent9AI/keendreams-security",
+    "category": "Auth & security"
+  },
+  "keyaos": {
+    "repo": "BingoWon/keyaos",
+    "category": "LLM gateways"
+  },
+  "keydrop": {
+    "repo": "all-right-LLC/keydrop",
+    "category": "Shops & payments"
+  },
+  "khalid": {
+    "repo": "thebigasif/khalid",
+    "category": "CMS & docs"
+  },
+  "kopje": {
+    "repo": "shuymn/kopje",
+    "category": "Community"
+  },
+  "kukuroo": {
+    "repo": "saiday/kukuroo",
+    "category": "Notifications"
+  },
+  "kurumi": {
+    "repo": "raskell-io/kurumi",
+    "category": "Notes"
+  },
+  "kurz": {
+    "repo": "mddanishyusuf/kurz",
+    "category": "Link shorteners"
+  },
+  "larafeed": {
+    "repo": "angristan/larafeed",
+    "category": "RSS & reading"
+  },
+  "latch": {
+    "repo": "aspershupadhyay/latch",
+    "category": "Remote access"
+  },
+  "letterdrop": {
+    "repo": "i365dev/LetterDrop",
+    "category": "Email"
+  },
+  "line-harness-oss": {
+    "repo": "Shudesu/line-harness-oss",
+    "category": "Business"
+  },
+  "linkytree": {
+    "repo": "gndx/linkytree",
+    "category": "Personal"
+  },
+  "livesync-workers": {
+    "repo": "odiak/livesync-workers",
+    "category": "Notes"
+  },
+  "llm-wiki-plugin": {
+    "repo": "praneybehl/llm-wiki-plugin",
+    "category": "AI agents"
+  },
+  "logicc2api": {
+    "repo": "JamesZhaoY/logicc2api",
+    "category": "LLM gateways"
+  },
+  "logseq-selfhost": {
+    "repo": "yshalsager/logseq-selfhost",
+    "category": "Notes"
+  },
+  "longtable": {
+    "repo": "s045pd/longtable",
+    "category": "Business"
+  },
+  "lookout": {
+    "repo": "acoyfellow/lookout",
+    "category": "Remote access"
+  },
+  "loophole": {
+    "repo": "eyalm2000/loophole",
+    "category": "Developer tools"
+  },
+  "lumimail": {
+    "repo": "cschanhniem/lumimail",
+    "category": "Email"
+  },
+  "lumisynth": {
+    "repo": "chthollyphile/lumisynth",
+    "category": "Media"
+  },
+  "lunacal": {
+    "repo": "tukiminya/lunacal",
+    "category": "Business"
+  },
+  "lynxterm": {
+    "repo": "LynxTR/lynxterm",
+    "category": "Remote access"
+  },
+  "mail": {
+    "repo": "mailxem/mail",
+    "category": "Email"
+  },
+  "mail2telegram": {
+    "repo": "tbxark/mail2telegram",
+    "category": "Email"
+  },
+  "mailbox-cloudflare": {
+    "repo": "harshcodezzz/mailbox-cloudflare",
+    "category": "Email"
+  },
+  "mailflare": {
+    "repo": "coworkinc/mailflare",
+    "category": "Email"
+  },
+  "mailflare-curetix": {
+    "repo": "Curetix/mailflare",
+    "category": "Temporary email"
+  },
+  "mailgate": {
+    "repo": "Dicka18/mailgate",
+    "category": "Temporary email"
+  },
+  "mailtrackmcp": {
+    "repo": "headlessfounder/MailTrackMCP",
+    "category": "Analytics"
+  },
+  "mailysend": {
+    "repo": "GagnDeep/mailysend",
+    "category": "Email"
+  },
+  "mcloud-dav": {
+    "repo": "lastcyh/mcloud-dav",
+    "category": "Files & storage"
+  },
+  "md-page": {
+    "repo": "maypaz/md.page",
+    "category": "CMS & docs"
+  },
+  "mdread": {
+    "repo": "techjewel/mdread",
+    "category": "Notes"
+  },
+  "mediaget": {
+    "repo": "hotier/MediaGet",
+    "category": "Media"
+  },
+  "meghnaad": {
+    "repo": "uroybd/Meghnaad",
+    "category": "Personal"
+  },
+  "meliora": {
+    "repo": "abloom25/Meliora",
+    "category": "Media"
+  },
+  "melody-auth": {
+    "repo": "ValueMelody/melody-auth",
+    "category": "Auth & security"
+  },
+  "memex-plugin": {
+    "repo": "linxule/memex-plugin",
+    "category": "Notes"
+  },
+  "memos-worker": {
+    "repo": "souvenp/memos-worker",
+    "category": "Notes"
+  },
+  "meraki-excap-cloudflare": {
+    "repo": "AdamSpera/meraki-excap-cloudflare",
+    "category": "Auth & security"
+  },
+  "meridian": {
+    "repo": "angristan/meridian",
+    "category": "Notes"
+  },
+  "mi-health-mcp": {
+    "repo": "wusaki0723/mi-health-mcp",
+    "category": "Personal"
+  },
+  "microfeed": {
+    "repo": "microfeed/microfeed",
+    "category": "CMS & docs"
+  },
+  "mietkartei-de": {
+    "repo": "OliverHennhoefer/mietkartei.de",
+    "category": "Business"
+  },
+  "mindash": {
+    "repo": "ddyy/mindash",
+    "category": "Personal"
+  },
+  "mingyu": {
+    "repo": "Brhiza/mingyu",
+    "category": "AI tools"
+  },
+  "minshop": {
+    "repo": "ddyy/minshop",
+    "category": "Shops & payments"
+  },
+  "minvoice": {
+    "repo": "ddyy/minvoice",
+    "category": "Finance"
+  },
+  "mist": {
+    "repo": "wusaki0723/mist",
+    "category": "LLM gateways"
+  },
+  "moemail": {
+    "repo": "beilunyang/moemail",
+    "category": "Temporary email"
+  },
+  "momo-backend": {
+    "repo": "Motues/Momo-Backend",
+    "category": "Community"
+  },
+  "monitorflare": {
+    "repo": "xusteve/MonitorFlare",
+    "category": "Status pages"
+  },
+  "monolith": {
+    "repo": "one-ea/Monolith",
+    "category": "CMS & docs"
+  },
+  "multi-agent-account-manager": {
+    "repo": "ldjx7/multi-agent-account-manager",
+    "category": "AI tools"
+  },
+  "nabiz": {
+    "repo": "productdevbook/nabiz",
+    "category": "Status pages"
+  },
+  "nazoauth": {
+    "repo": "nazozero/NazoAuth",
+    "category": "Auth & security"
+  },
+  "nimbus": {
+    "repo": "kclejeune/nimbus",
+    "category": "Git & CI"
+  },
+  "nodecrypt": {
+    "repo": "shuaiplus/nodecrypt",
+    "category": "Chat & realtime"
+  },
+  "nodrix": {
+    "repo": "decoded-cipher/nodrix",
+    "category": "Business"
+  },
+  "noop": {
+    "repo": "huacnlee/noop",
+    "category": "AI agents"
+  },
+  "noteflare": {
+    "repo": "homielab/noteflare",
+    "category": "Notes"
+  },
+  "notenextra": {
+    "repo": "Trance-0/NoteNextra",
+    "category": "Notes"
+  },
+  "novaworker": {
+    "repo": "IRNova/NovaWorker",
+    "category": "Remote access"
+  },
+  "novel-copilot": {
+    "repo": "doctoroyy/novel-copilot",
+    "category": "AI tools"
+  },
+  "nowen-note": {
+    "repo": "cropflre/nowen-note",
+    "category": "Notes"
+  },
+  "nowen-reader": {
+    "repo": "cropflre/nowen-reader",
+    "category": "Media"
+  },
+  "nowen-video": {
+    "repo": "cropflre/nowen-video",
+    "category": "Media"
+  },
+  "nsmetry": {
+    "repo": "huacnlee/nsmetry",
+    "category": "Analytics"
+  },
+  "nudge": {
+    "repo": "junioralive/nudge",
+    "category": "AI tools"
+  },
+  "nuxtpress": {
+    "repo": "gmitch215/nuxtpress",
+    "category": "CMS & docs"
+  },
+  "nyra": {
+    "repo": "MHDLabs/Nyra",
+    "category": "Personal"
+  },
+  "officeflare": {
+    "repo": "nemorize/officeflare",
+    "category": "Business"
+  },
+  "ogcops": {
+    "repo": "codercops/ogcops",
+    "category": "Developer tools"
+  },
+  "ohstatus": {
+    "repo": "oddinpay/ohstatus",
+    "category": "Status pages"
+  },
+  "omnimail": {
+    "repo": "mibgb65-cloud/OmniMail",
+    "category": "Email"
+  },
+  "open-artifacts": {
+    "repo": "coda0HQ/open-artifacts",
+    "category": "AI agents"
+  },
+  "open-lc": {
+    "repo": "LeUKi/open-lc",
+    "category": "Files & storage"
+  },
+  "open-seo": {
+    "repo": "every-app/open-seo",
+    "category": "Analytics"
+  },
+  "open-temp-mail": {
+    "repo": "Syntax-Error-1337/Open-Temp-Mail",
+    "category": "Temporary email"
+  },
+  "openadkit-open-source-ai-marketing-tool": {
+    "repo": "IamRamgarhia/OpenAdKit-Open-Source-AI-Marketing-Tool",
+    "category": "AI tools"
+  },
+  "openai-gemini": {
+    "repo": "PublicAffairs/openai-gemini",
+    "category": "LLM gateways"
+  },
+  "openai-webui-lite": {
+    "repo": "icheer/openai-webui-lite",
+    "category": "AI tools"
+  },
+  "opencode-cowork-proxy": {
+    "repo": "cucoleadan/opencode-cowork-proxy",
+    "category": "LLM gateways"
+  },
+  "opendots": {
+    "repo": "diggerhq/opendots",
+    "category": "AI agents"
+  },
+  "openfabriq": {
+    "repo": "openfabriq/openfabriq",
+    "category": "AI agents"
+  },
+  "opengym": {
+    "repo": "rcnsh/opengym",
+    "category": "Personal"
+  },
+  "openinbox": {
+    "repo": "sums001/OpenInbox",
+    "category": "Email"
+  },
+  "openinspection": {
+    "repo": "InspectorHub/OpenInspection",
+    "category": "Business"
+  },
+  "openlist-worker": {
+    "repo": "OpenListTeam/OpenList-Worker",
+    "category": "Files & storage"
+  },
+  "openshop": {
+    "repo": "AJFrio/OpenShop",
+    "category": "Shops & payments"
+  },
+  "openshortlink": {
+    "repo": "idhamsy/openshortlink",
+    "category": "Link shorteners"
+  },
+  "opensing": {
+    "repo": "a-streetcoder/OpenSing",
+    "category": "Media"
+  },
+  "opensro-bot-lean": {
+    "repo": "nixxane/opensro-bot-lean",
+    "category": "Personal"
+  },
+  "orange-inbox": {
+    "repo": "InventiveHQ/orange-inbox",
+    "category": "Email"
+  },
+  "otsmail": {
+    "repo": "otscup/otsmail",
+    "category": "Email"
+  },
+  "ownlist": {
+    "repo": "pfstr/ownlist",
+    "category": "Email"
+  },
+  "ownsync": {
+    "repo": "humanglitch191/ownsync",
+    "category": "Notes"
+  },
+  "paa-pub": {
+    "repo": "daryltd/paa.pub",
+    "category": "CMS & docs"
+  },
+  "pagefeather": {
+    "repo": "skyphusion-labs/pagefeather",
+    "category": "CMS & docs"
+  },
+  "paje": {
+    "repo": "jonesphillip/paje",
+    "category": "Notifications"
+  },
+  "parcel": {
+    "repo": "hyphy-void/Parcel",
+    "category": "Files & storage"
+  },
+  "pastebin-worker": {
+    "repo": "SharzyL/pastebin-worker",
+    "category": "Pastebins"
+  },
+  "pastebin-worker-xiadd": {
+    "repo": "xiadd/pastebin-worker",
+    "category": "Pastebins"
+  },
+  "pay-personal": {
+    "repo": "ptn1411/pay-personal",
+    "category": "Shops & payments"
+  },
+  "pedit": {
+    "repo": "piconic-ai/pedit",
+    "category": "Developer tools"
+  },
+  "personal-blog": {
+    "repo": "Zoroaaa/personal-blog",
+    "category": "CMS & docs"
+  },
+  "phantom-mail": {
+    "repo": "Unknown-2829/Phantom-mail",
+    "category": "Temporary email"
+  },
+  "pi-bridge": {
+    "repo": "cr-zhichen/pi-bridge",
+    "category": "AI tools"
+  },
+  "pingflare": {
+    "repo": "isala404/pingflare",
+    "category": "Status pages"
+  },
+  "placeholders-dev": {
+    "repo": "Cherry/placeholders.dev",
+    "category": "Developer tools"
+  },
+  "podcasts": {
+    "repo": "JamieCurnow/Podcasts",
+    "category": "Media"
+  },
+  "postie-mcp": {
+    "repo": "darkiceinteractive/postie-mcp",
+    "category": "Email"
+  },
+  "projektor": {
+    "repo": "TAJD/projektor",
+    "category": "Business"
+  },
+  "psm-panel": {
+    "repo": "jinqians/psm-panel",
+    "category": "Remote access"
+  },
+  "pulld": {
+    "repo": "harlan-zw/pulld",
+    "category": "AI agents"
+  },
+  "punctual": {
+    "repo": "CCCrafts/punctual",
+    "category": "Business"
+  },
+  "puppet-master": {
+    "repo": "Potato-dev-inc/puppet-master",
+    "category": "AI agents"
+  },
+  "pursae": {
+    "repo": "pursae/pursae",
+    "category": "CMS & docs"
+  },
+  "qiaomu-page": {
+    "repo": "joeseesun/qiaomu-page",
+    "category": "AI agents"
+  },
+  "quan-ly-nhan-su": {
+    "repo": "quantritute/quan-ly-nhan-su",
+    "category": "Business"
+  },
+  "quarto-revealjs-live-questions": {
+    "repo": "seandavi/quarto-revealjs-live-questions",
+    "category": "Business"
+  },
+  "quickinbox": {
+    "repo": "DivinPrince/quickinbox",
+    "category": "Email"
+  },
+  "quiet-md": {
+    "repo": "s1dashu/quiet-md",
+    "category": "Notes"
+  },
+  "quireink": {
+    "repo": "joiha-steven/quireink",
+    "category": "CMS & docs"
+  },
+  "r2-explorer": {
+    "repo": "G4brym/R2-Explorer",
+    "category": "Files & storage"
+  },
+  "r2-web": {
+    "repo": "vikiboss/r2-web",
+    "category": "Files & storage"
+  },
+  "r2-webdav": {
+    "repo": "abersheeran/r2-webdav",
+    "category": "Files & storage"
+  },
+  "r2filebox": {
+    "repo": "workHMZ/r2filebox",
+    "category": "Files & storage"
+  },
+  "ratatoskr": {
+    "repo": "kan/ratatoskr",
+    "category": "RSS & reading"
+  },
+  "rc-pos": {
+    "repo": "ranajahanzaib/rc-pos",
+    "category": "Business"
+  },
+  "rdc": {
+    "repo": "ANODs/RDC",
+    "category": "Remote access"
+  },
+  "rdf-label-cache": {
+    "repo": "recalcitrantsupplant/rdf-label-cache",
+    "category": "Developer tools"
+  },
+  "rdrx": {
+    "repo": "clarkhacks/RdRx",
+    "category": "Link shorteners"
+  },
+  "rdyrct": {
+    "repo": "baronunread/rdyrct",
+    "category": "Link shorteners"
+  },
+  "ready-set-mail": {
+    "repo": "fellowship-dev/ready-set-mail",
+    "category": "Auth & security"
+  },
+  "reccado": {
+    "repo": "santigamo/reccado",
+    "category": "Email"
+  },
+  "recipe-jar": {
+    "repo": "sbmagar13/recipe-jar",
+    "category": "Personal"
+  },
+  "reflare": {
+    "repo": "eckoln/reflare",
+    "category": "Email"
+  },
+  "relay": {
+    "repo": "YuriCrystal/relay",
+    "category": "Link shorteners"
+  },
+  "relaybox": {
+    "repo": "HueGild/RelayBox",
+    "category": "Files & storage"
+  },
+  "reminal": {
+    "repo": "harshalgajjar/Reminal",
+    "category": "Remote access"
+  },
+  "renewhelper": {
+    "repo": "ieax/renewhelper",
+    "category": "Finance"
+  },
+  "renewlet": {
+    "repo": "zhiyingzzhou/renewlet",
+    "category": "Finance"
+  },
+  "repo-pulse": {
+    "repo": "ayagmar/repo-pulse",
+    "category": "Notifications"
+  },
+  "repoaccess-core": {
+    "repo": "EdgeKits/repoaccess-core",
+    "category": "Business"
+  },
+  "resumis": {
+    "repo": "garylab/resumis",
+    "category": "Personal"
+  },
+  "rin": {
+    "repo": "openRin/Rin",
+    "category": "CMS & docs"
+  },
+  "ripgit": {
+    "repo": "deathbyknowledge/ripgit",
+    "category": "Git & CI"
+  },
+  "rivian-mcp": {
+    "repo": "zentered-studios/rivian-mcp",
+    "category": "AI tools"
+  },
+  "roadbook": {
+    "repo": "chenxuan520/roadbook",
+    "category": "Personal"
+  },
+  "roim-picx": {
+    "repo": "roimdev/roim-picx",
+    "category": "Image hosting"
+  },
+  "rowflare": {
+    "repo": "rowflare-oss/rowflare",
+    "category": "Business"
+  },
+  "rsilo": {
+    "repo": "jonocodes/RSilo",
+    "category": "Files & storage"
+  },
+  "rsmps": {
+    "repo": "GustafMos/rsmps",
+    "category": "Media"
+  },
+  "rsroleplay": {
+    "repo": "redsusvn/rsroleplay",
+    "category": "AI tools"
+  },
+  "rssworker": {
+    "repo": "yllhwa/RSSWorker",
+    "category": "RSS & reading"
+  },
+  "saasmail": {
+    "repo": "choyiny/saasmail",
+    "category": "Email"
+  },
+  "saavn-extension": {
+    "repo": "EchoMusicApp/320kbs-extension",
+    "category": "Media"
+  },
+  "saihub": {
+    "repo": "xqe2011/saihub",
+    "category": "AI agents"
+  },
+  "savr": {
+    "repo": "jonocodes/savr",
+    "category": "Notes"
+  },
+  "sbsm": {
+    "repo": "TooonyChen/sbsm",
+    "category": "Remote access"
+  },
+  "second-brain-cloudflare": {
+    "repo": "rahilp/second-brain-cloudflare",
+    "category": "AI tools"
+  },
+  "seeder": {
+    "repo": "danielsyauqi/Seeder",
+    "category": "Business"
+  },
+  "seiza": {
+    "repo": "yesiamalex/Seiza",
+    "category": "Chat & realtime"
+  },
+  "seo-audit": {
+    "repo": "nurkamol/seo-audit",
+    "category": "Analytics"
+  },
+  "serangkai": {
+    "repo": "sewadahapp/serangkai",
+    "category": "AI agents"
+  },
+  "sesnoop": {
+    "repo": "scttcper/SESnoop",
+    "category": "Analytics"
+  },
+  "shard": {
+    "repo": "aliveranme/shard",
+    "category": "Git & CI"
+  },
+  "sharehtml": {
+    "repo": "jonesphillip/sharehtml",
+    "category": "AI agents"
+  },
+  "shoalbase": {
+    "repo": "Cherry/shoalbase",
+    "category": "Developer tools"
+  },
+  "shortener": {
+    "repo": "Agenty/shortener",
+    "category": "Link shorteners"
+  },
+  "shorthop": {
+    "repo": "jntegz/shorthop",
+    "category": "Link shorteners"
+  },
+  "shortlink": {
+    "repo": "botnick/shortlink",
+    "category": "Link shorteners"
+  },
+  "shortvideo-html": {
+    "repo": "jiuhunwl/shortvideo-html",
+    "category": "Media"
+  },
+  "shotsync": {
+    "repo": "Defiabell/shotsync",
+    "category": "Files & storage"
+  },
+  "shrtnr": {
+    "repo": "oddbit/shrtnr",
+    "category": "Link shorteners"
+  },
+  "silinx": {
+    "repo": "pmnmalo/Silinx",
+    "category": "Developer tools"
+  },
+  "sink": {
+    "repo": "miantiao-me/Sink",
+    "category": "Link shorteners"
+  },
+  "sketchbook": {
+    "repo": "fayazara/sketchbook",
+    "category": "Personal"
+  },
+  "skillsgist": {
+    "repo": "Qsnh/skillsgist",
+    "category": "AI agents"
+  },
+  "slurp": {
+    "repo": "hitSlop/slurp",
+    "category": "Analytics"
+  },
+  "smail": {
+    "repo": "akazwz/smail",
+    "category": "Temporary email"
+  },
+  "sonicjs": {
+    "repo": "SonicJs-Org/sonicjs",
+    "category": "CMS & docs"
+  },
+  "soul-brews-cat-lab-webhook-relay": {
+    "repo": "Soul-Brews-Studio/soul-brews-cat-lab-webhook-relay",
+    "category": "Developer tools"
+  },
+  "spore": {
+    "repo": "acoyfellow/spore",
+    "category": "Developer tools"
+  },
+  "statusbeam": {
+    "repo": "pleaseai/statusbeam",
+    "category": "Status pages"
+  },
+  "streamx-api": {
+    "repo": "imzyrix/streamx-api",
+    "category": "Developer tools"
+  },
+  "string-artifacts": {
+    "repo": "usestring/string-artifacts",
+    "category": "CMS & docs"
+  },
+  "studio": {
+    "repo": "outerbase/studio",
+    "category": "Developer tools"
+  },
+  "sub-box": {
+    "repo": "kleinrui/sub-box",
+    "category": "Developer tools"
+  },
+  "sub-graft": {
+    "repo": "Fallensakura715/Sub-Graft",
+    "category": "Remote access"
+  },
+  "sub-merger-cfworker": {
+    "repo": "figozhu/Sub-Merger-CFWorker",
+    "category": "Developer tools"
+  },
+  "sub2api": {
+    "repo": "PlaygrndLabs/sub2api",
+    "category": "LLM gateways"
+  },
+  "subflare-vinext": {
+    "repo": "Merack/subflare-vinext",
+    "category": "Finance"
+  },
+  "sublink-worker": {
+    "repo": "7Sageer/sublink-worker",
+    "category": "Developer tools"
+  },
+  "subpilot": {
+    "repo": "guanxi660-crypto/SubPilot",
+    "category": "AI tools"
+  },
+  "substracker": {
+    "repo": "wangwangit/SubsTracker",
+    "category": "Personal"
+  },
+  "supaflare": {
+    "repo": "supaflare/supaflare",
+    "category": "Link shorteners"
+  },
+  "sveltia-cms-additions": {
+    "repo": "sveltia/sveltia-cms-additions",
+    "category": "CMS & docs"
+  },
+  "sveltia-cms-auth": {
+    "repo": "sveltia/sveltia-cms-auth",
+    "category": "Auth & security"
+  },
+  "swarm": {
+    "repo": "acoyfellow/swarm",
+    "category": "AI agents"
+  },
+  "synch": {
+    "repo": "hjinco/synch",
+    "category": "Notes"
+  },
+  "tack": {
+    "repo": "ascorbic/tack",
+    "category": "Notes"
+  },
+  "tallyflare": {
+    "repo": "xueelf/tallyflare",
+    "category": "Analytics"
+  },
+  "taoli-tools-signer": {
+    "repo": "taoli-tools/taoli-tools-signer",
+    "category": "Developer tools"
+  },
+  "task-phone": {
+    "repo": "csr0403p-bit/Task-Phone",
+    "category": "AI agents"
+  },
+  "tasklog": {
+    "repo": "natsumeaurlia/Tasklog",
+    "category": "Business"
+  },
+  "telegram-card": {
+    "repo": "Malith-Rukshan/telegram-card",
+    "category": "Personal"
+  },
+  "telegram-feedback-bot": {
+    "repo": "ghzxs/telegram-feedback-bot",
+    "category": "Business"
+  },
+  "telegram-mcp": {
+    "repo": "iamnalinor/telegram-mcp",
+    "category": "Chat & realtime"
+  },
+  "telegram-mirrotalk": {
+    "repo": "tanaer/Telegram_MirroTalk",
+    "category": "Chat & realtime"
+  },
+  "telegram-private-chatbot": {
+    "repo": "jikssha/telegram_private_chatbot",
+    "category": "Chat & realtime"
+  },
+  "telegram2rss": {
+    "repo": "akopachov/telegram2rss",
+    "category": "RSS & reading"
+  },
+  "telegrambyapss": {
+    "repo": "soheylfarzanedev/TelegramByapss",
+    "category": "Developer tools"
+  },
+  "tempik": {
+    "repo": "hirotomasato/tempik",
+    "category": "Temporary email"
+  },
+  "tg-transcribot": {
+    "repo": "PublicAffairs/tg-transcribot",
+    "category": "AI tools"
+  },
+  "threads-space": {
+    "repo": "danielcorin/threads.space",
+    "category": "Chat & realtime"
+  },
+  "threshold": {
+    "repo": "KareemmSayed/Threshold",
+    "category": "AI tools"
+  },
+  "timoot": {
+    "repo": "TimoWilhelm/timoot",
+    "category": "Chat & realtime"
+  },
+  "torah-mcp": {
+    "repo": "JonathanB555/torah-mcp",
+    "category": "Developer tools"
+  },
+  "track": {
+    "repo": "gateweavehq/track",
+    "category": "Business"
+  },
+  "tracker": {
+    "repo": "betich/tracker",
+    "category": "Personal"
+  },
+  "traks": {
+    "repo": "shivamanupadi/traks",
+    "category": "Analytics"
+  },
+  "truedraft-cad": {
+    "repo": "truedraftcad/truedraft-cad",
+    "category": "Developer tools"
+  },
+  "tshop": {
+    "repo": "tshop-app/tshop",
+    "category": "Shops & payments"
+  },
+  "turborepo-remote-cache": {
+    "repo": "AdiRishi/turborepo-remote-cache",
+    "category": "Developer tools"
+  },
+  "turborepo-remote-cache-cloudflare": {
+    "repo": "AdiRishi/turborepo-remote-cache",
+    "category": "Developer tools"
+  },
+  "twilio-mcp": {
+    "repo": "outboundani/twilio-mcp",
+    "category": "AI tools"
+  },
+  "typedwebhook-tools": {
+    "repo": "inngest/typedwebhook.tools",
+    "category": "Developer tools"
+  },
+  "typix": {
+    "repo": "monkeyWie/typix",
+    "category": "AI tools"
+  },
+  "uptimeflare": {
+    "repo": "lyc8503/UptimeFlare",
+    "category": "Status pages"
+  },
+  "uptimepolaris": {
+    "repo": "XingLingQAQ/UptimePolaris",
+    "category": "Status pages"
+  },
+  "usage-guard-collector": {
+    "repo": "HowardZlh/usage-guard-collector",
+    "category": "Developer tools"
+  },
+  "valpoint": {
+    "repo": "xiongaox/ValPoint",
+    "category": "Notes"
+  },
+  "van-nav": {
+    "repo": "Mereithhh/van-nav",
+    "category": "Personal"
+  },
+  "vauly": {
+    "repo": "jotyy/vauly",
+    "category": "Auth & security"
+  },
+  "vibesdk": {
+    "repo": "cloudflare/vibesdk",
+    "category": "AI agents"
+  },
+  "viraliz": {
+    "repo": "agmmnn/viraliz",
+    "category": "Media"
+  },
+  "vmail": {
+    "repo": "oiov/vmail",
+    "category": "Temporary email"
+  },
+  "vmbridge": {
+    "repo": "vkpdeveloper/vmbridge",
+    "category": "AI agents"
+  },
+  "voicecafe-tts": {
+    "repo": "Raincarnator/VoiceCafe-TTS",
+    "category": "AI tools"
+  },
+  "voom": {
+    "repo": "aritropaul/voom",
+    "category": "Media"
+  },
+  "voter98": {
+    "repo": "98tools/voter98",
+    "category": "Business"
+  },
+  "vr": {
+    "repo": "foursmith/vr",
+    "category": "Media"
+  },
+  "wallid": {
+    "repo": "Alain00/wallid",
+    "category": "Business"
+  },
+  "warp-config-generator-vercel": {
+    "repo": "Thiefgg/warp-config-generator-vercel",
+    "category": "Remote access"
+  },
+  "webhook-relay-oss": {
+    "repo": "Soul-Brews-Studio/webhook-relay-oss",
+    "category": "Analytics"
+  },
+  "webhooks-proxy-tunnel": {
+    "repo": "peter-leonov/webhooks-proxy-tunnel",
+    "category": "Developer tools"
+  },
+  "weft": {
+    "repo": "jonesphillip/weft",
+    "category": "AI agents"
+  },
+  "werkschaft": {
+    "repo": "kang-sw/werkschaft",
+    "category": "AI tools"
+  },
+  "whatsflare": {
+    "repo": "dannybyarun/whatsflare",
+    "category": "Chat & realtime"
+  },
+  "whelkmail": {
+    "repo": "WhelkMail/WhelkMail",
+    "category": "Email"
+  },
+  "wiki3-ai-site": {
+    "repo": "wiki3-ai/wiki3-ai-site",
+    "category": "AI tools"
+  },
+  "wisp-science": {
+    "repo": "xuzhougeng/wisp-science",
+    "category": "AI agents"
+  },
+  "wispstudy": {
+    "repo": "xuzhougeng/WispStudy",
+    "category": "Notes"
+  },
+  "worker-your-ip": {
+    "repo": "jim60105/worker-your-ip",
+    "category": "Developer tools"
+  },
+  "workers-firecrawl": {
+    "repo": "G4brym/workers-firecrawl",
+    "category": "Developer tools"
+  },
+  "workers-status-page": {
+    "repo": "WalshyDev/workers-status-page",
+    "category": "Status pages"
+  },
+  "wormhole": {
+    "repo": "MuhammadHananAsghar/wormhole",
+    "category": "Remote access"
+  },
+  "x-harness-oss": {
+    "repo": "Shudesu/x-harness-oss",
+    "category": "Business"
+  },
+  "x-video-download": {
+    "repo": "anhao/x-video-download",
+    "category": "Media"
+  },
+  "yaos": {
+    "repo": "kavinsood/yaos",
+    "category": "Notes"
+  },
+  "yixi": {
+    "repo": "Defiabell/yixi",
+    "category": "Personal"
+  },
+  "ynab-mcp-server": {
+    "repo": "calebl/ynab-mcp-server",
+    "category": "Finance"
+  },
+  "zerobin": {
+    "repo": "suminhthanh/zerobin",
+    "category": "Pastebins"
+  },
+  "zerodrop": {
+    "repo": "huilygyc/ZeroDrop",
+    "category": "Developer tools"
+  },
+  "zmusic": {
+    "repo": "AboutUip/ZMusic",
+    "category": "Media"
+  },
+  "zonuly": {
+    "repo": "Tejmul/Zonuly",
+    "category": "Personal"
+  },
+  "zq-chat": {
+    "repo": "bayueqi/ZQ-Chat",
+    "category": "Chat & realtime"
+  }
+}

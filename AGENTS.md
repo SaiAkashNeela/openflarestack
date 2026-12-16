@@ -28,10 +28,12 @@ Environment variables are listed in `.env.example`.
 - `lib/` – shared by the scripts, the build **and the browser** (shipped as-is to `/lib/`). Keep it
   free of Node-only APIs and secrets.
 - `scripts/daily.js` + `scripts/stages/` – import → discover → refresh → filter → enrich → classify → publish.
-- `scripts/build-site.js` – every page, `sitemap.xml`, `robots.txt`, `llms.txt`, the JSON API and `_headers`.
-- `scripts/lib/` – Node-only helpers (GitHub client, data store, CSS minifier, title/description limits).
+- `scripts/build-site.js` – every page, `sitemap.xml`, `robots.txt`, `llms.txt`, the JSON API, `_headers` and `_redirects`.
+- `scripts/lib/` – Node-only helpers (GitHub client, data store, CSS minifier, title/description limits,
+  the indexing rule `quality.js`, Workers Free plan limits `cloudflare-free.js`, `redirects.js`).
 - `site/` – `site/styles.css` (inlined into every page at build time), `site/app.js`, static assets.
-- `data/` – written by the pipeline. Hand decisions go in `data/overrides.json` only.
+- `data/` – written by the pipeline. Hand decisions go in `data/overrides.json` only (`"index": true|false`
+  forces an app page in or out of search indexing). `data/slugs.json` is every slug ever published.
 - `test/` – `node --test` files. `test/site-build.test.js` builds the whole site from a hostile fixture.
 
 ## Conventions
@@ -42,7 +44,11 @@ Environment variables are listed in `.env.example`.
 - JSON-LD is written with `JSON.stringify(...).replace(/</g, '\\u003c')`. Keep it that way.
 - Meta titles and descriptions go through `pageTitle()` / `clipText()` (`scripts/lib/seo.js`) in
   `layout()`. Don't bypass them.
-- Slugs are stable forever once assigned (`scripts/stages/publish.js`). Never rename existing slugs.
+- Slugs are stable forever once assigned (`scripts/stages/publish.js`), including through repo renames.
+  Never rename existing slugs; a slug that leaves the catalog gets a 301 from `data/slugs.json`.
+- Only app pages that pass `scripts/lib/quality.js` are indexable and in the sitemap; the rest get
+  `noindex, follow` and stay unchanged. Facts on pages come from catalog data or `cloudflare-free.js`
+  (official Cloudflare numbers with sources and a checked date); never write prose about an app.
 - Markdown, `llms.txt` and JSON outputs are text, not HTML; they are served with explicit
   `Content-Type` and `nosniff` from `_headers`.
 

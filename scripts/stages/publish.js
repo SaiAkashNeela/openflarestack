@@ -6,6 +6,7 @@ import { readJson, writeJson, writeText, keyOf } from '../lib/store.js';
 import { slugify, CATEGORIES, NEW_DAYS, licenceStatus } from '../../lib/config.js';
 import { log } from '../lib/gh.js';
 import { eligible } from './classify.js';
+import { updateSlugHistory } from '../lib/redirects.js';
 
 const AUTO_CONFIDENCE = 0.8;
 
@@ -58,10 +59,15 @@ export function publish(db, runStats = {}) {
     if (status === 'listed') listed.push(r);
   }
 
-  // Stable slugs: assigned once, kept forever.
-  const taken = new Set(Object.values(db.repos).map((r) => r.slug).filter(Boolean));
+  // Stable slugs: assigned once, kept forever. data/slugs.json remembers every slug ever published,
+  // so a repo that comes back gets its old slug, and no other app can take a retired one.
+  const slugs = readJson('slugs.json', {});
+  const pastSlug = new Map(Object.entries(slugs).map(([s, h]) => [keyOf(h.repo), s]));
+  const taken = new Set([...Object.values(db.repos).flatMap((r) => [r.slug, ...(r.old_slugs || [])]).filter(Boolean), ...Object.keys(slugs)]);
   for (const r of listed.sort((a, b) => a.first_seen.localeCompare(b.first_seen) || a.repo.localeCompare(b.repo))) {
     if (r.slug) continue;
+    const past = pastSlug.get(keyOf(r.repo));
+    if (past && !Object.values(db.repos).some((x) => x !== r && x.slug === past)) { r.slug = past; continue; }
     const [owner, name] = r.repo.split('/');
     let s = slugify(name);
     if (!s || taken.has(s)) s = slugify(`${name}-${owner}`);
@@ -120,6 +126,10 @@ export function publish(db, runStats = {}) {
     categories: CATEGORIES.map((name) => ({ name, slug: slugify(name), count: apps.filter((a) => a.category === name).length })).filter((c) => c.count),
     apps,
   };
+
+  // Record tonight's slugs, so the site can redirect any that leave later (scripts/lib/redirects.js).
+  const oldSlugs = new Map(listed.filter((r) => r.old_slugs?.length).map((r) => [r.slug, r.old_slugs]));
+  if (updateSlugHistory(slugs, apps, oldSlugs)) writeJson('slugs.json', Object.fromEntries(Object.entries(slugs).sort(([a], [b]) => (a < b ? -1 : 1))));
 
   // Only rewrite when something other than the timestamp changed, so quiet nights make no commit.
   const strip = (c) => JSON.stringify({ ...c, generated_at: null });

@@ -29,7 +29,12 @@ function app(i, over = {}) {
 function buildFixture() {
   const dir = mkdtempSync(join(tmpdir(), 'ofs-escape-'));
   const apps = [app(0), app(1), app(2, { replaces: `Mailchimp 1 ${XSS}` }), app(3, { repo: `owner3/x${QUOTE}`, deploy_url: null }),
-    app(4, { name: 'Long', replaces: 'A very long product name that goes on', description: 'An app whose description from the README keeps going and going well past what a search result will ever show, so the page has to shorten it for the meta tags without cutting words.' })];
+    app(4, { name: 'Long', replaces: 'A very long product name that goes on', description: 'An app whose description from the README keeps going and going well past what a search result will ever show, so the page has to shorten it for the meta tags without cutting words.' }),
+    // Below the quality bar (few stars): noindex, out of the sitemap.
+    app(5, { stars: 3, replaces: `Notion ${XSS}` }),
+    // Forced in and out by overrides.json, whatever the rule says.
+    app(6, { stars: 1, replaces: `Notion ${XSS}`, bindings: ['D1', 'DO', 'Em'], config_file: `wrangler.toml${XSS}`, deploy_url: null, first_seen: `2026${XSS}`, latest_release: { tag: `v2${XSS}`, published_at: `2026${XSS}` } }),
+    app(7, { stars: 900, replaces: `Notion ${XSS}`, repo: 'Owner7/App7' })];
   const catalog = {
     generated_at: '2026-11-17T03:00:00Z',
     counts: { tracked: 4, matched: 4, listed: 4, review: 0, new: 4, by_source: { search: 4 } },
@@ -38,9 +43,17 @@ function buildFixture() {
   };
   const file = join(dir, 'catalog.json');
   writeFileSync(file, JSON.stringify(catalog));
+  const overrides = join(dir, 'overrides.json');
+  writeFileSync(overrides, JSON.stringify({ 'owner6/app6': { index: true }, 'owner7/app7': { index: false } }));
+  // Slugs that left the catalog: one renamed (app0 used to be old-app0), one delisted, plus a live one and a hostile one.
+  const slugs = join(dir, 'slugs.json');
+  writeFileSync(slugs, JSON.stringify({
+    'old-app0': { repo: 'OWNER0/app0', category: 'Email' }, delisted: { repo: 'x/delisted', category: 'Email' },
+    app1: { repo: 'owner1/app1', category: 'Email' }, [`evil${XSS}`]: { repo: 'x/evil', category: 'Email' },
+  }));
   const out = join(dir, 'dist');
   execFileSync(process.execPath, [join(ROOT, 'scripts', 'build-site.js')], {
-    env: { ...process.env, CATALOG_FILE: file, OUT_DIR: out, SKIP_AVATARS: '1' },
+    env: { ...process.env, CATALOG_FILE: file, OUT_DIR: out, SKIP_AVATARS: '1', OVERRIDES_FILE: overrides, SLUGS_FILE: slugs },
     stdio: 'pipe',
   });
   return { dir, out };
@@ -107,4 +120,75 @@ test('titles and descriptions fit search results and link previews', () => {
     }
   }
   assert.deepEqual(bad, []);
+});
+
+const page = (p) => readFileSync(join(fx.out, p, 'index.html'), 'utf8');
+const robots = (html) => html.match(/<meta name="robots" content="([^"]*)">/)[1];
+const sitemapPaths = () => [...readFileSync(join(fx.out, 'sitemap.xml'), 'utf8').matchAll(/<loc>https:\/\/[^/]+([^<]*)<\/loc>/g)].map((m) => m[1]);
+
+test('app pages below the quality bar are noindex, follow and left out of the sitemap, but still built', () => {
+  assert.equal(robots(page('apps/app5')), 'noindex, follow');
+  assert.match(robots(page('apps/app0')), /^index, follow/);
+  const paths = sitemapPaths();
+  assert.ok(paths.includes('/apps/app0/'));
+  assert.ok(!paths.includes('/apps/app5/'));
+  for (const p of paths) assert.match(robots(page(p.slice(1))), /^index/, `${p} is in the sitemap but noindex`);
+});
+
+test('overrides.json "index" forces a page in or out', () => {
+  assert.match(robots(page('apps/app6')), /^index/);
+  assert.equal(robots(page('apps/app7')), 'noindex, follow');
+  assert.ok(sitemapPaths().includes('/apps/app6/'));
+  assert.ok(!sitemapPaths().includes('/apps/app7/'));
+});
+
+test('indexable app pages get the derived sections; noindex pages stay as they were', () => {
+  const rich = page('apps/app6');
+  for (const h of ['What it uses on Cloudflare', 'How to deploy', 'Licence and activity', 'Similar apps']) assert.ok(rich.includes(h), h);
+  assert.match(rich, /Free plan: 5 million rows read/);
+  assert.match(rich, /only send to verified destination addresses/);
+  assert.match(rich, /npx wrangler d1 create/);
+  const plain = page('apps/app5');
+  for (const h of ['What it uses on Cloudflare', 'How to deploy', 'Similar apps', 'Free plan: ']) assert.ok(!plain.includes(h), h);
+});
+
+test('"Similar apps" on indexable pages only links to indexable pages', () => {
+  const indexable = new Set(sitemapPaths());
+  for (const slug of ['app0', 'app1', 'app2', 'app6']) {
+    const m = page(`apps/${slug}`).match(/<ul class="related similar">([\s\S]*?)<\/ul>/);
+    assert.ok(m, `${slug} has no similar apps`);
+    for (const l of m[1].matchAll(/href="([^"]+)"/g)) assert.ok(indexable.has(l[1]), `${slug} links to noindex ${l[1]}`);
+  }
+});
+
+test('alternatives hubs: three or more apps are indexed with a comparison table, two stay up as noindex', () => {
+  const alts = readdirSync(join(fx.out, 'alternatives')).filter((n) => statSync(join(fx.out, 'alternatives', n)).isDirectory());
+  const notion = alts.find((n) => n.startsWith('notion'));
+  assert.ok(notion, alts.join(','));
+  assert.match(robots(page(`alternatives/${notion}`)), /^index/);
+  assert.match(page(`alternatives/${notion}`), /<table class="cmp">/);
+  assert.ok(sitemapPaths().includes(`/alternatives/${notion}/`));
+  const two = alts.find((n) => n.startsWith('mailchimp-1'));
+  assert.equal(robots(page(`alternatives/${two}`)), 'noindex, follow');
+  assert.ok(!sitemapPaths().includes(`/alternatives/${two}/`));
+  assert.match(page('category/email'), /What these apps need on Cloudflare/);
+  assert.ok(page('category/email').includes(`href="/alternatives/${notion}/"`), 'category links to its hub');
+});
+
+test('_redirects sends old slugs on, never shadows a live page, and skips unsafe slugs', () => {
+  const lines = readFileSync(join(fx.out, '_redirects'), 'utf8').split('\n').filter((l) => l && !l.startsWith('#'));
+  for (const l of lines) assert.match(l, /^\/[a-z0-9/.-]+ \/[a-z0-9/.-]* 301$/, l);
+  assert.ok(lines.includes('/apps/old-app0/ /apps/app0/ 301'));
+  assert.ok(lines.includes('/apps/old-app0.md /apps/app0.md 301'));
+  assert.ok(lines.includes('/apps/delisted/ /category/email/ 301'));
+  assert.ok(!lines.some((l) => l.startsWith('/apps/app1')), 'a live slug must not redirect');
+  assert.ok(!lines.some((l) => l.includes('evil')));
+});
+
+test('the JSON API says which app pages are indexable', () => {
+  const all = JSON.parse(readFileSync(join(fx.out, 'api', 'v1', 'apps.json'), 'utf8'));
+  const by = Object.fromEntries(all.apps.map((a) => [a.slug, a.indexable]));
+  assert.equal(by.app0, true);
+  assert.equal(by.app5, false);
+  assert.equal(by.app7, false);
 });

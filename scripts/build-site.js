@@ -6,11 +6,14 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, readdirSync } f
 import { createHash } from 'node:crypto';
 import { join, dirname, resolve, relative, isAbsolute } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { BINDINGS, GROUPS } from '../lib/bindings.js';
+import { BINDINGS, GROUPS, ORDER } from '../lib/bindings.js';
 import { SITE_URL, CATALOG_REPO, TOP_N, AUTHOR, CATEGORY_INFO, slugify } from '../lib/config.js';
 import { esc, row, mqCard, tile, tiles, appDetail, appPath, avatar, ICONS, SPRITE_SYMBOLS, k, ago, daysSince } from '../lib/render.js';
 import { minifyCss } from './lib/minify-css.js';
 import { clipText, pageTitle } from './lib/seo.js';
+import { indexDecision, similarApps, licenceLine, MIN_HUB_APPS } from './lib/quality.js';
+import { FREE_PLAN, WORKER, CHECKED, PRICING_URL, planFit, FIT_LABEL } from './lib/cloudflare-free.js';
+import { redirectRules, redirectsFile } from './lib/redirects.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 // CATALOG_FILE, OUT_DIR and SKIP_AVATARS=1 let tests build from a fixture into a temp folder, offline.
@@ -72,6 +75,15 @@ async function fetchAvatars() {
 }
 const avatarCount = await fetchAvatars();
 
+// Which app pages search engines are asked to index (scripts/lib/quality.js). data/overrides.json can
+// force one either way with "index": true or false. OVERRIDES_FILE and SLUGS_FILE let tests use fixtures.
+const readData = (env, name, fallback) => {
+  try { return JSON.parse(readFileSync(process.env[env] ? resolve(process.env[env]) : join(ROOT, 'data', name), 'utf8')); } catch { return fallback; }
+};
+const overrides = Object.fromEntries(Object.entries(readData('OVERRIDES_FILE', 'overrides.json', {})).map(([r, v]) => [r.toLowerCase(), v]));
+for (const a of apps) [a.indexable, a.index_reason] = indexDecision(a, now, overrides[a.repo.toLowerCase()]?.index);
+const indexed = apps.filter((a) => a.indexable);
+
 function write(path, html) {
   const p = join(OUT, path);
   mkdirSync(dirname(p), { recursive: true });
@@ -98,7 +110,7 @@ function layout({ title, description, path, body, jsonld = [], page = 'page', no
 <title>${esc(full)}</title>
 <meta name="description" content="${esc(desc)}">
 <link rel="canonical" href="${esc(url)}">
-<meta name="robots" content="${noindex ? 'noindex' : 'index, follow, max-image-preview:large, max-snippet:-1'}">
+<meta name="robots" content="${noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1'}">
 <meta property="og:type" content="${type}">
 <meta property="og:site_name" content="OpenFlareStack">
 <meta property="og:locale" content="en_GB">
@@ -217,6 +229,70 @@ const ALTS = (() => {
 const hasPage = (alt) => alt.apps.length >= 2;
 const altPath = (alt) => (hasPage(alt) ? `/alternatives/${alt.slug}/` : appPath(alt.apps[0]));
 const altOf = (a) => ALTS.find((x) => x.apps.includes(a));
+// Pages for two alternatives stay up (URLs are forever) but only hubs with MIN_HUB_APPS or more are indexed.
+const hubIndexable = (alt) => alt.apps.length >= MIN_HUB_APPS;
+
+// ---------- Facts derived from the catalog, for app, hub and category pages ----------
+const plural = (n, one, many = one + 's') => `${n} ${n === 1 ? one : many}`;
+const isoDay = (s) => String(s || '').slice(0, 10);
+const docLink = (url, text = 'Cloudflare docs') => `<a href="${esc(url)}" rel="noopener">${esc(text)}</a>`;
+// One line under each binding on an indexable app page: what the Workers Free plan includes.
+const freeNote = (x) => {
+  const f = FREE_PLAN[x];
+  if (!f) return `<br><span class="fp">Free plan: not sure, so check <a href="${PRICING_URL}" rel="noopener">Cloudflare’s pricing</a>.</span>`;
+  return `<br><span class="fp fit-${f.fit}">Free plan: ${esc(f.free)}${f.note ? ` ${esc(f.note)}` : ''} ${docLink(f.url, 'Source')}</span>`;
+};
+function planSummary(a) {
+  const b = a.bindings || [];
+  if (!b.length) return `It sets up nothing beyond the Worker itself, so only the Workers limits apply.`;
+  const fit = planFit(b);
+  if (fit === 'yes') return `Everything it sets up is included in Cloudflare’s Workers Free plan, within the daily and monthly limits listed for each one.`;
+  if (fit === 'limited') return `It can run on the Workers Free plan, with a catch: ${b.filter((x) => FREE_PLAN[x]?.note).map((x) => esc(FREE_PLAN[x].note)).join(' ')}`;
+  return `We couldn’t confirm a free allowance for everything it sets up, so check <a href="${PRICING_URL}" rel="noopener">Cloudflare’s pricing</a>.`;
+}
+// Commands to create a resource before `wrangler deploy`. Bindings missing here need no separate step.
+const CREATE_CMD = { D1: 'npx wrangler d1 create', KV: 'npx wrangler kv namespace create', R2: 'npx wrangler r2 bucket create', Q: 'npx wrangler queues create', Hd: 'npx wrangler hyperdrive create' };
+function deploySteps(a) {
+  const b = a.bindings || [];
+  const names = list(b.map((x) => BINDINGS[x].n));
+  const cfg = a.config_file ? `<code>${esc(a.config_file)}</code>` : 'its wrangler config';
+  const steps = a.deploy_url
+    ? [
+      `Press <b>Deploy to Cloudflare</b> at the top of this page. ${a.has_deploy_button ? 'It’s the same button the project’s README uses.' : `The project’s README has no button, so this one points Cloudflare at its ${cfg}.`}`,
+      `Sign in to Cloudflare and connect GitHub when asked. Cloudflare copies <code>${esc(a.repo)}</code> into your GitHub account.`,
+      b.length ? `Cloudflare creates what it needs in your account: ${esc(names)}.` : 'There are no databases or buckets to create.',
+      'Cloudflare builds and deploys it with Workers Builds.',
+      'Read the README for anything it needs after the first deploy, then use the update snippet above to pull new versions.',
+    ]
+    : [
+      `Clone it: <code>git clone https://github.com/${esc(a.repo)}.git</code>`,
+      b.some((x) => CREATE_CMD[x])
+        ? `Create what it uses and put the names or IDs into ${cfg}: ${b.filter((x) => CREATE_CMD[x]).map((x) => `${esc(BINDINGS[x].n)} (<code>${CREATE_CMD[x]}</code>)`).join(', ')}.`
+        : `Nothing needs creating by hand${b.length ? `: ${esc(names)} ${b.length === 1 ? 'is' : 'are'} set up from ${cfg} on deploy` : ''}.`,
+      'Deploy with <code>npx wrangler deploy</code>, or the deploy script its README gives.',
+      'Read the README for settings and secrets it needs.',
+    ];
+  return `<ol class="dsteps">${steps.map((s) => `<li>${s}</li>`).join('')}</ol>`;
+}
+// "12 use D1 database, 7 KV namespace, ..." for a group of apps.
+function usageLine(group) {
+  const n = {};
+  for (const a of group) for (const x of a.bindings || []) n[x] = (n[x] || 0) + 1;
+  return Object.entries(n).sort((x, y) => y[1] - x[1]).slice(0, 4).map(([x, c]) => `${BINDINGS[x].n} (${c})`);
+}
+// A short, derived intro for a category or hub: how they deploy and what they need on Cloudflare.
+function groupFacts(group) {
+  const button = group.filter((a) => a.deploy_url).length;
+  const fits = { yes: 0, limited: 0, check: 0 };
+  for (const a of group) fits[planFit(a.bindings || [])]++;
+  const bare = group.filter((a) => !(a.bindings || []).length).length;
+  const used = usageLine(group);
+  return [
+    `${button === group.length ? (group.length === 1 ? 'It deploys' : `All ${group.length} deploy`) : `${button} of ${group.length} deploy`} with a Deploy to Cloudflare button${button < group.length ? `; ${group.length - button} install with Wrangler from the command line` : ''}.`,
+    used.length ? `What they set up most often: ${list(used)}.` : '',
+    `${fits.yes} only use Cloudflare products included in the Workers Free plan${bare ? ` (${bare} of them set up nothing beyond the Worker)` : ''}${fits.limited ? `, and ${fits.limited} can run on Free with limits (${list(ORDER.filter((x) => FREE_PLAN[x]?.short && group.some((a) => (a.bindings || []).includes(x))).map((x) => FREE_PLAN[x].short))})` : ''}${fits.check ? `, and ${fits.check} need a look at Cloudflare’s pricing` : ''}.`,
+  ].filter(Boolean).join(' ');
+}
 
 // ---------- Home ----------
 function home() {
@@ -403,30 +479,49 @@ function appTitle(a) {
 }
 
 function appPage(a) {
-  const d = appDetail(a, total, { now, headingTag: 'h1', idPrefix: 'page' });
-  const related = apps.filter((x) => x.category === a.category && x.repo !== a.repo).slice(0, 6);
+  // Pages below the quality bar (scripts/lib/quality.js) stay exactly as they were, only with noindex.
+  const rich = a.indexable;
+  const d = appDetail(a, total, { now, headingTag: 'h1', idPrefix: 'page', bindingNote: rich ? freeNote : null });
+  const related = rich ? similarApps(a, apps) : apps.filter((x) => x.category === a.category && x.repo !== a.repo).slice(0, 6);
   const trail = [['Catalog', '/'], [a.category, catPath(a.category)], [a.name, null]];
   const description = `${a.description.replace(/\.?$/, '.')} Open source (${a.license}). ${a.deploy_url ? 'Deploy it to your own Cloudflare account in one click.' : 'Install it on your own Cloudflare account.'}`;
   const b = a.bindings || [];
   const alt = altOf(a);
+  const fit = planFit(b);
+  const freeAnswer = rich
+    ? (fit === 'yes' ? 'Everything it sets up is included in Cloudflare’s Workers Free plan, up to the limits on this page.' : fit === 'limited' ? 'It can run on Cloudflare’s Workers Free plan, with the limits noted on this page.' : `Check <a href="${PRICING_URL}" rel="noopener">Cloudflare’s pricing</a> for what it sets up.`)
+    : 'Running it uses your own Cloudflare account, and small setups usually fit in the free plan.';
   const faq = [
     [`What is ${a.name}?`, `${esc(a.description.replace(/\.?$/, '.'))}${a.replaces ? ` It’s an open-source, self-hosted alternative to ${esc(a.replaces)}.` : ''} It runs on Cloudflare Workers in your own account.`],
     [`What does ${a.name} set up in my Cloudflare account?`, b.length ? `${esc(list(b.map((x) => BINDINGS[x].n)))}. They are created in your account, so the data stays yours.` : 'We didn’t find any bindings in its wrangler config, so it may be a plain Worker. Check its README for setup steps.'],
     [`How do I deploy ${a.name}?`, a.deploy_url ? 'Press Deploy to Cloudflare. Cloudflare copies the repository into your GitHub account, creates what it needs and deploys it with Workers Builds.' : `It installs from the command line. Follow the steps in the <a href="https://github.com/${esc(a.repo)}#readme" rel="noopener">${esc(a.repo)} README</a>.`],
-    [`Is ${a.name} free and open source?`, `Yes. It’s published under the ${esc(a.license)} licence. Running it uses your own Cloudflare account, and small setups usually fit in the free plan.`],
+    [`Is ${a.name} free and open source?`, `Yes. It’s published under the ${esc(a.license)} licence. ${freeAnswer}`],
     [`How do I update ${a.name}?`, `Pull from the original repository and redeploy: add <code>https://github.com/${esc(a.repo)}.git</code> as an upstream remote, run <code>git pull upstream ${esc(a.default_branch || 'main')}</code>, then <code>npx wrangler deploy</code>.`],
   ];
+  const lic = licenceLine(a.license);
+  const days = daysSince(a.pushed_at, now);
+  // Sections only indexable pages get: built from the catalog and cloudflare-free.js, nothing invented.
+  const extra = rich ? `<section class="xsec" aria-labelledby="cf-h"><h2 id="cf-h">What it uses on Cloudflare</h2>`
+      + `<p>${planSummary(a)}</p>`
+      + `<p class="small">Every app here runs as a Worker. Workers Free plan: ${esc(WORKER.free)} ${docLink(WORKER.url, 'Source')}. Limits are from Cloudflare’s pricing pages, checked ${CHECKED}; whether an app stays inside them depends on how much you use it.</p></section>`
+    + `<section class="xsec" aria-labelledby="dep-h"><h2 id="dep-h">How to deploy ${esc(a.name)}</h2>${deploySteps(a)}</section>`
+    + `<section class="xsec" aria-labelledby="lic-h"><h2 id="lic-h">Licence and activity</h2>`
+      + `<p><b>${esc(a.license)}</b>${lic ? `: ${esc(lic)}` : '. Read the licence file in the repository for what it allows.'}</p>`
+      + `<p>Last commit ${ago(days)} (${esc(isoDay(a.pushed_at))})${a.latest_release ? `, latest release ${esc(a.latest_release.tag)}${a.latest_release.published_at ? ` on ${esc(isoDay(a.latest_release.published_at))}` : ''}` : ', no published releases'}. ${(a.stars || 0).toLocaleString('en-GB')} stars on GitHub. Listed on OpenFlareStack since ${esc(isoDay(a.first_seen))}, ranked ${a.rank} of ${total} overall and ${a.category_rank} in ${esc(a.category)}.</p></section>`
+    : '';
+  const relatedBox = rich
+    ? `<h2>Similar apps</h2>${related.length ? `<ul class="related similar">${related.map((x) => `<li><a href="${appPath(x)}">${avatar(x, 'av-sm')}<b>${esc(x.name)}</b><small>${x.replaces ? `Instead of ${esc(x.replaces)}` : esc(x.category)}</small></a></li>`).join('')}</ul>` : '<p>None that meet our bar yet.</p>'}`
+    : `<h2>More ${esc(lower(a.category))} apps</h2>${related.length ? `<ul class="related">${related.map((x) => `<li><a href="${appPath(x)}">${avatar(x, 'av-sm')}<b>${esc(x.name)}</b><small>${x.replaces ? `Instead of ${esc(x.replaces)}` : esc(x.repo)}</small></a></li>`).join('')}</ul>` : '<p>This is the only one so far.</p>'}`;
   const body = `<main class="wrap page">
   ${crumbs(trail)}
   <div class="app-page">
     <article class="app-card">
       <div class="sheet-head">${d.head}</div>
-      <div class="sheet-body">${d.body}</div>
+      <div class="sheet-body">${d.body}${extra}</div>
     </article>
     <aside>
       <div class="aside-box">
-        <h2>More ${esc(lower(a.category))} apps</h2>
-        ${related.length ? `<ul class="related">${related.map((x) => `<li><a href="${appPath(x)}">${avatar(x, 'av-sm')}<b>${esc(x.name)}</b><small>${x.replaces ? `Instead of ${esc(x.replaces)}` : esc(x.repo)}</small></a></li>`).join('')}</ul>` : '<p>This is the only one so far.</p>'}
+        ${relatedBox}
         <p style="margin-top:.7rem"><a href="${catPath(a.category)}">See all ${esc(a.category)} apps</a></p>
       </div>
       ${alt && alt.apps.length > 1 ? `<div class="aside-box"><h2>Other ${esc(alt.name)} alternatives</h2><p>${alt.apps.length} apps in the catalog replace ${esc(alt.name)}. <a href="${altPath(alt)}">Compare them</a>.</p></div>` : ''}
@@ -443,6 +538,7 @@ function appPage(a) {
     description,
     path: appPath(a),
     body,
+    noindex: !a.indexable,
     markdown: `/apps/${a.slug}.md`,
     jsonld: [faqLd(faq), {
       '@context': 'https://schema.org',
@@ -469,6 +565,8 @@ function categoryPage(c) {
   const list = apps.filter((a) => a.category === c.name);
   const trail = [['Catalog', '/'], [c.name, null]];
   const swaps = [...new Set(list.map((a) => a.replaces).filter(Boolean))].slice(0, 4);
+  // Indexable "alternatives to X" hubs with at least one app in this category.
+  const hubs = ALTS.filter((x) => hubIndexable(x) && x.apps.some((a) => a.category === c.name));
   const lede = `${CATEGORY_INFO[c.name] ? CATEGORY_INFO[c.name] + ' ' : ''}${list.length} open-source app${list.length === 1 ? '' : 's'} you can run on your own Cloudflare account${swaps.length ? `, including alternatives to ${swaps.join(', ').replace(/, ([^,]*)$/, ' and $1')}` : ''}. Ranked by stars and recent commits, rebuilt every night.`;
   const body = `<main class="wrap page">
   ${crumbs(trail)}
@@ -478,6 +576,7 @@ function categoryPage(c) {
   </div>
   <nav class="chips" aria-label="Other categories">${catalog.categories.map((x) => `<a class="cat"${x.name === c.name ? ' aria-current="page" aria-pressed="true"' : ''} href="${catPath(x.name)}"><span>${esc(x.name)}</span><span class="n">${x.count}</span></a>`).join('')}</nav>
   <div class="view-rows"><ol class="list">${list.map((a) => row(a, now)).join('')}</ol></div>
+  <section class="prose xsec" aria-labelledby="cf-h"><h2 id="cf-h">What these apps need on Cloudflare</h2><p>${esc(groupFacts(list))}</p>${hubs.length ? `<p>Compare: ${hubs.map((x) => `<a href="${altPath(x)}">${esc(x.name)} alternatives</a> (${x.apps.length})`).join(', ')}.</p>` : ''}<p class="small">Free-plan limits from Cloudflare’s pricing pages, checked ${CHECKED}. Each app page lists them.</p></section>
 </main>`;
   write(`category/${c.slug}/index.html`, layout({
     title: `Self-hosted ${lower(c.name)} apps for Cloudflare`,
@@ -502,9 +601,10 @@ function alternativePage(alt) {
   const best = alt.apps[0];
   const n = alt.apps.length;
   const lede = `${n} open-source, self-hosted ${alt.name} alternative${n === 1 ? '' : 's'} you can deploy to your own Cloudflare account. No subscription, no seat limits, and your data stays in your account.`;
+  const freeN = alt.apps.filter((a) => planFit(a.bindings || []) === 'yes').length;
   const faq = [
     [`What is the best open-source ${alt.name} alternative on Cloudflare?`, `${esc(best.name)} ranks highest right now, with ${k(best.stars)} GitHub stars and its last commit ${ago(daysSince(best.pushed_at, now))}. ${esc(best.description)}`],
-    [`Can I self-host a ${alt.name} alternative for free?`, `Yes. ${n === 1 ? 'This app is' : 'These apps are'} open source, and ${n === 1 ? 'it runs' : 'they run'} on Cloudflare Workers in your own account. Small setups usually fit in Cloudflare’s free plan.`],
+    [`Can I self-host a ${alt.name} alternative for free?`, `Yes. ${n === 1 ? 'This app is' : 'These apps are'} open source, and ${n === 1 ? 'it runs' : 'they run'} on Cloudflare Workers in your own account. ${freeN === n ? (n === 1 ? 'It only uses' : `All ${n} only use`) : `${freeN} of ${n} only use`} Cloudflare products included in the Workers Free plan, up to its daily limits.`],
     ['How do I install one?', 'Open the app and press Deploy to Cloudflare, or follow the install steps in its README. Cloudflare creates the databases and storage it needs in your account.'],
   ];
   const body = `<main class="wrap page">
@@ -514,6 +614,15 @@ function alternativePage(alt) {
     <p>${esc(lede)}</p>
   </div>
   <div class="view-rows"><ol class="list">${alt.apps.map((a) => row(a, now)).join('')}</ol></div>
+  <section class="xsec" aria-labelledby="cmp-h">
+    <h2 id="cmp-h">${esc(alt.name)} alternatives compared</h2>
+    <p class="cmp-lede">${esc(groupFacts(alt.apps))}</p>
+    <div class="cmp-wrap"><table class="cmp">
+      <thead><tr><th scope="col">App</th><th scope="col">Sets up on Cloudflare</th><th scope="col">Workers Free plan</th><th scope="col">Install</th><th scope="col">Licence</th><th scope="col">Last commit</th></tr></thead>
+      <tbody>${alt.apps.map((a) => `<tr><th scope="row"><a href="${appPath(a)}">${esc(a.name)}</a></th><td>${(a.bindings || []).length ? esc(list((a.bindings || []).map((x) => BINDINGS[x].n))) : 'Nothing beyond the Worker'}</td><td>${FIT_LABEL[planFit(a.bindings || [])]}</td><td>${a.deploy_url ? 'Deploy button' : 'Wrangler CLI'}</td><td>${esc(a.license)}</td><td>${esc(isoDay(a.pushed_at))}</td></tr>`).join('')}</tbody>
+    </table></div>
+    <p class="small">Free-plan limits from Cloudflare’s pricing pages, checked ${CHECKED}; each app page lists them. Whether an app stays inside them depends on how much you use it.</p>
+  </section>
   ${faqHtml(`${alt.name} alternative questions`, faq)}
 </main>`;
   write(`alternatives/${alt.slug}/index.html`, layout({
@@ -521,6 +630,7 @@ function alternativePage(alt) {
     description: lede,
     path: altPath(alt),
     body,
+    noindex: !hubIndexable(alt),
     markdown: `/alternatives/${alt.slug}.md`,
     jsonld: [crumbsLd(trail), faqLd(faq), {
       '@context': 'https://schema.org',
@@ -645,7 +755,7 @@ function listMarkdown(title, intro, list, pageUrl) {
 const apiLean = (a) => ({
   slug: a.slug, name: a.name, repo: a.repo, description: a.description, category: a.category,
   replaces: a.replaces, rank: a.rank, category_rank: a.category_rank, stars: a.stars, license: a.license,
-  bindings: a.bindings || [], deploy_url: a.deploy_url, pushed_at: a.pushed_at, is_new: a.is_new,
+  bindings: a.bindings || [], deploy_url: a.deploy_url, pushed_at: a.pushed_at, is_new: a.is_new, indexable: a.indexable,
   url: SITE_URL + appPath(a), markdown: `${SITE_URL}/apps/${a.slug}.md`, api: `${SITE_URL}/api/v1/apps/${a.slug}.json`,
 });
 const apiFull = (a) => ({
@@ -737,8 +847,9 @@ function notFound() {
 function sitemap() {
   const urls = [['/', built], ['/alternatives/', built], ['/api/', built], ['/credits/', built],
     ...catalog.categories.map((c) => [catPath(c.name), built]),
-    ...ALTS.filter(hasPage).map((x) => [altPath(x), built]),
-    ...apps.map((a) => [appPath(a), String(a.pushed_at).slice(0, 10)])];
+    ...ALTS.filter(hubIndexable).map((x) => [altPath(x), built]),
+    // Only pages that meet the quality bar; the rest are noindex and stay out (scripts/lib/quality.js).
+    ...indexed.map((a) => [appPath(a), String(a.pushed_at).slice(0, 10)])];
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(([u, d]) => `  <url><loc>${SITE_URL}${u}</loc><lastmod>${d}</lastmod></url>`).join('\n')}\n</urlset>\n`);
   // Search engines and AI crawlers are all welcome: being cited by answer engines is the point.
   const bots = ['Googlebot', 'Bingbot', 'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'Claude-SearchBot',
@@ -822,4 +933,8 @@ write('_headers', `/styles.css
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
 `);
 
-console.log(`build: ${avatarCount} avatars saved, ${apps.length} app pages, ${catalog.categories.length} category pages, ${ALTS.filter(hasPage).length} alternatives pages -> dist/`);
+// Old app URLs (renamed or delisted apps) redirect permanently; see scripts/lib/redirects.js.
+const redirects = redirectRules(readData('SLUGS_FILE', 'slugs.json', {}), apps, catalog.categories);
+write('_redirects', redirectsFile(redirects));
+
+console.log(`build: ${avatarCount} avatars saved, ${apps.length} app pages (${indexed.length} indexable), ${catalog.categories.length} category pages, ${ALTS.filter(hasPage).length} alternatives pages (${ALTS.filter(hubIndexable).length} indexable), ${redirects.length} redirects -> dist/`);

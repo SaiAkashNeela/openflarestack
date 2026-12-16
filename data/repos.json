@@ -10026,7 +10026,10 @@
         "model": "recursive/flint-v1.0:free",
         "at": "2026-11-19"
       },
-      "slug": "turborepo-remote-cache"
+      "slug": "turborepo-remote-cache",
+      "old_slugs": [
+        "turborepo-remote-cache-cloudflare"
+      ]
     },
     "adithyaa-kumar/coursedbs": {
       "repo": "Adithyaa-Kumar/coursedbs",
@@ -71863,7 +71866,10 @@
         "model": "cohere/north-mini-code:free",
         "at": "2026-10-30"
       },
-      "slug": "320kbs-extension"
+      "slug": "320kbs-extension",
+      "old_slugs": [
+        "saavn-extension"
+      ]
     },
     "eckoln/kanca": {
       "repo": "eckoln/kanca",
@@ -179217,7 +179223,10 @@
         "model": "nvidia/nemotron-3.5-lightning:free",
         "at": "2026-12-08"
       },
-      "slug": "ember"
+      "slug": "ember",
+      "old_slugs": [
+        "ember-cloudflare"
+      ]
     },
     "nyoungo/edgeblog": {
       "repo": "nyoungo/EdgeBlog",

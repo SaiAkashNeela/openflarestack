@@ -9,6 +9,20 @@ const FIELDS = `nameWithOwner name stargazerCount pushedAt isArchived isFork isP
 
 export const needsRefresh = (r) => !r.gone;
 
+// Folds the record of a renamed repo into the record already tracked under its new name. Slugs are
+// forever, so the old slug carries over; if both were published, the old one is kept in old_slugs
+// and the site redirects it (scripts/lib/redirects.js).
+export function mergeRenamed(target, old) {
+  for (const s of old.sources) if (!target.sources.includes(s)) target.sources.push(s);
+  target.hints ||= old.hints;
+  if (old.first_seen && (!target.first_seen || old.first_seen < target.first_seen)) target.first_seen = old.first_seen;
+  const olds = [...(old.old_slugs || []), ...(old.slug ? [old.slug] : [])];
+  if (!target.slug && olds.length) target.slug = olds.pop();
+  const keep = [...new Set([...(target.old_slugs || []), ...olds])].filter((s) => s !== target.slug);
+  if (keep.length) target.old_slugs = keep;
+  return target;
+}
+
 export async function refresh(db) {
   const targets = Object.values(db.repos).filter(needsRefresh);
   log(`refresh: ${targets.length} repos`);
@@ -68,9 +82,8 @@ async function applyBatch(db, batch, counters) {
       r.repo = d.nameWithOwner;
       if (oldKey !== newKey) {
         if (db.repos[newKey]) {
-          // Already tracked under the new name: merge sources and drop the old record.
-          for (const s of r.sources) if (!db.repos[newKey].sources.includes(s)) db.repos[newKey].sources.push(s);
-          db.repos[newKey].hints ||= r.hints;
+          // Already tracked under the new name (usually discovered under it tonight): merge and drop the old record.
+          mergeRenamed(db.repos[newKey], r);
         } else {
           db.repos[newKey] = r;
         }
