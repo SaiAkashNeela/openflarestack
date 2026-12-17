@@ -727,6 +727,10 @@
     "repo": "idinging/freemail",
     "category": "Temporary email"
   },
+  "freshbos": {
+    "repo": "wesbos/freshbos",
+    "category": "Finance"
+  },
   "ftle": {
     "repo": "boomzero/ftle",
     "category": "CMS & docs"
