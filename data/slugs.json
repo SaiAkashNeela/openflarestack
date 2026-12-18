@@ -59,6 +59,10 @@
     "repo": "miraclx/aiohub",
     "category": "Media"
   },
+  "alap": {
+    "repo": "andevbd/alap",
+    "category": "Chat & realtime"
+  },
   "aliasflare": {
     "repo": "charleswei118/aliasflare",
     "category": "Temporary email"
@@ -531,6 +535,10 @@
     "repo": "ArnabXD/Dropbox-Index",
     "category": "Files & storage"
   },
+  "dropdm": {
+    "repo": "hasanyahsitr/dropdm",
+    "category": "Chat & realtime"
+  },
   "dubias": {
     "repo": "Ikaleio/dubias",
     "category": "Developer tools"
@@ -658,6 +666,10 @@
   "flaremo": {
     "repo": "realchendahuang/FlareMo",
     "category": "Notes"
+  },
+  "flarepanel": {
+    "repo": "flarepanel-dev/flarepanel",
+    "category": "Analytics"
   },
   "flaretown": {
     "repo": "cortezcristian/flaretown",
@@ -894,6 +906,10 @@
   "img-shenzjd-com": {
     "repo": "wu529778790/img.shenzjd.com",
     "category": "Image hosting"
+  },
+  "inkloop": {
+    "repo": "duanxianpi/InkLoop",
+    "category": "Notes"
   },
   "insightflare": {
     "repo": "RavelloH/InsightFlare",
@@ -1163,6 +1179,10 @@
     "repo": "one-ea/Monolith",
     "category": "CMS & docs"
   },
+  "mshare": {
+    "repo": "minorcell/mshare",
+    "category": "Files & storage"
+  },
   "multi-agent-account-manager": {
     "repo": "ldjx7/multi-agent-account-manager",
     "category": "AI tools"
@@ -1406,6 +1426,10 @@
   "projektor": {
     "repo": "TAJD/projektor",
     "category": "Business"
+  },
+  "proxy-ip-tester": {
+    "repo": "Vauth/proxy-ip-tester",
+    "category": "Developer tools"
   },
   "psm-panel": {
     "repo": "jinqians/psm-panel",
