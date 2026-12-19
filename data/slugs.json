@@ -103,6 +103,10 @@
     "repo": "Sma1lboy/artifact-share",
     "category": "Developer tools"
   },
+  "askhuman": {
+    "repo": "Naituw/AskHuman",
+    "category": "AI agents"
+  },
   "atalaya": {
     "repo": "dcarrillo/atalaya",
     "category": "Status pages"
@@ -974,6 +978,10 @@
   "khalid": {
     "repo": "thebigasif/khalid",
     "category": "CMS & docs"
+  },
+  "khras": {
+    "repo": "SPARKY-CR/khras",
+    "category": "Chat & realtime"
   },
   "kopje": {
     "repo": "shuymn/kopje",
