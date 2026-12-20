@@ -47,6 +47,10 @@
     "repo": "abuiles/agents-kanban",
     "category": "AI agents"
   },
+  "agy-family": {
+    "repo": "xy-tuoren/agy-family",
+    "category": "AI tools"
+  },
   "ai-relay": {
     "repo": "MoyuFamily/ai-relay",
     "category": "LLM gateways"
@@ -451,6 +455,10 @@
     "repo": "cooly-me/cooly-kiwi",
     "category": "AI agents"
   },
+  "coucou": {
+    "repo": "Louis-CFM/coucou",
+    "category": "Developer tools"
+  },
   "counterscale": {
     "repo": "benvinegar/counterscale",
     "category": "Analytics"
@@ -526,6 +534,10 @@
   "draw": {
     "repo": "MY-Final/draw",
     "category": "AI tools"
+  },
+  "drill-bit": {
+    "repo": "wst-ki/drill-bit",
+    "category": "Developer tools"
   },
   "droidline": {
     "repo": "KnifeLemon/Droidline",
@@ -911,6 +923,10 @@
     "repo": "wu529778790/img.shenzjd.com",
     "category": "Image hosting"
   },
+  "imprint": {
+    "repo": "acoyfellow/imprint",
+    "category": "Developer tools"
+  },
   "inkloop": {
     "repo": "duanxianpi/InkLoop",
     "category": "Notes"
@@ -1166,6 +1182,10 @@
   "minvoice": {
     "repo": "ddyy/minvoice",
     "category": "Finance"
+  },
+  "mirushin": {
+    "repo": "emp0ry/MiruShin",
+    "category": "Media"
   },
   "mist": {
     "repo": "wusaki0723/mist",
@@ -1483,6 +1503,14 @@
     "repo": "joiha-steven/quireink",
     "category": "CMS & docs"
   },
+  "quran-studio": {
+    "repo": "DashingMZA/quran-studio",
+    "category": "Media"
+  },
+  "quran-video-maker": {
+    "repo": "DashingMZA/quran-video-maker",
+    "category": "Media"
+  },
   "r2-explorer": {
     "repo": "G4brym/R2-Explorer",
     "category": "Files & storage"
@@ -1622,6 +1650,10 @@
   "saihub": {
     "repo": "xqe2011/saihub",
     "category": "AI agents"
+  },
+  "saltnet": {
+    "repo": "realtvop/SaltNet",
+    "category": "Media"
   },
   "savr": {
     "repo": "jonocodes/savr",
@@ -1773,6 +1805,10 @@
   },
   "substracker": {
     "repo": "wangwangit/SubsTracker",
+    "category": "Personal"
+  },
+  "sultanx-dev": {
+    "repo": "sultanxdev/sultanx.dev",
     "category": "Personal"
   },
   "supaflare": {
