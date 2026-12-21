@@ -103,6 +103,10 @@
     "repo": "loadchange/apex-ai-proxy",
     "category": "LLM gateways"
   },
+  "apple-music-downloader": {
+    "repo": "AMDL-Web/apple-music-downloader",
+    "category": "Media"
+  },
   "artifact-share": {
     "repo": "Sma1lboy/artifact-share",
     "category": "Developer tools"
@@ -691,6 +695,10 @@
     "repo": "cortezcristian/flaretown",
     "category": "AI agents"
   },
+  "flaretune": {
+    "repo": "arctan303/FlareTune",
+    "category": "Media"
+  },
   "flashback-raw-editor-web": {
     "repo": "deknared/flashback-raw-editor-web",
     "category": "Media"
@@ -967,6 +975,10 @@
     "repo": "0-RTT/JSimages",
     "category": "Files & storage"
   },
+  "kabine": {
+    "repo": "witscher/kabine",
+    "category": "Chat & realtime"
+  },
   "kaeri": {
     "repo": "bitknox/kaeri",
     "category": "Media"
@@ -1031,9 +1043,17 @@
     "repo": "Shudesu/line-harness-oss",
     "category": "Business"
   },
+  "link": {
+    "repo": "WolfLineage/link",
+    "category": "Developer tools"
+  },
   "linkytree": {
     "repo": "gndx/linkytree",
     "category": "Personal"
+  },
+  "live-financial-dashboard": {
+    "repo": "danielaicc/live-financial-dashboard",
+    "category": "Finance"
   },
   "livesync-workers": {
     "repo": "odiak/livesync-workers",
@@ -1218,6 +1238,10 @@
   "muse-task-coordinator": {
     "repo": "jimu2000/muse-task-coordinator",
     "category": "AI agents"
+  },
+  "muse-telegram-bridge": {
+    "repo": "aozorae/muse-telegram-bridge",
+    "category": "Chat & realtime"
   },
   "nabiz": {
     "repo": "productdevbook/nabiz",
