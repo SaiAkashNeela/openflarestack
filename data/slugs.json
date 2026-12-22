@@ -83,9 +83,17 @@
     "repo": "yetone/alma-relay",
     "category": "Remote access"
   },
+  "alook": {
+    "repo": "alookai/alook",
+    "category": "Chat & realtime"
+  },
   "am-hook": {
     "repo": "itouakirai/am-hook",
     "category": "Media"
+  },
+  "anansi": {
+    "repo": "jojomensah89/anansi",
+    "category": "Personal"
   },
   "ansa": {
     "repo": "rizaardiyanto1412/ansa",
@@ -319,6 +327,10 @@
     "repo": "bitoceango/civideo",
     "category": "Media"
   },
+  "claros": {
+    "repo": "claroshq/claros",
+    "category": "Email"
+  },
   "claude-garmin-mcp": {
     "repo": "yershalom/claude-garmin-mcp",
     "category": "AI tools"
@@ -386,6 +398,10 @@
   "cloudflare-os": {
     "repo": "cloudflare/cloudflare-os",
     "category": "AI tools"
+  },
+  "cloudflare-pages-blog": {
+    "repo": "clouddrive-code/cloudflare-pages-blog",
+    "category": "CMS & docs"
   },
   "cloudflare-temp-email": {
     "repo": "dreamhunter2333/cloudflare_temp_email",
@@ -469,6 +485,10 @@
   },
   "cpa-cron-web": {
     "repo": "wuyifan666888/cpa-cron-web",
+    "category": "Business"
+  },
+  "crm": {
+    "repo": "vibase-ai/crm",
     "category": "Business"
   },
   "cubeflare": {
@@ -699,6 +719,10 @@
     "repo": "arctan303/FlareTune",
     "category": "Media"
   },
+  "flarewatch": {
+    "repo": "saminnet/flarewatch",
+    "category": "Status pages"
+  },
   "flashback-raw-editor-web": {
     "repo": "deknared/flashback-raw-editor-web",
     "category": "Media"
@@ -762,6 +786,10 @@
   "freemail": {
     "repo": "idinging/freemail",
     "category": "Temporary email"
+  },
+  "freeply": {
+    "repo": "chris-jk/freeply",
+    "category": "Business"
   },
   "freshbos": {
     "repo": "wesbos/freshbos",
@@ -855,9 +883,17 @@
     "repo": "mcontartesi/health-monitor",
     "category": "Status pages"
   },
+  "heatmapseo": {
+    "repo": "BennettBlackCode/heatmapseo",
+    "category": "Analytics"
+  },
   "helius-rpc-proxy": {
     "repo": "helius-labs/helius-rpc-proxy",
     "category": "Developer tools"
+  },
+  "helppuff": {
+    "repo": "knowtific/helppuff",
+    "category": "Business"
   },
   "hermes-telegram-proxy": {
     "repo": "alt-glitch/hermes-telegram-proxy",
@@ -922,6 +958,10 @@
   "hushreply": {
     "repo": "lakpriya1s/hushreply",
     "category": "Business"
+  },
+  "id": {
+    "repo": "gateweavehq/id",
+    "category": "Auth & security"
   },
   "image-mailmerge": {
     "repo": "98tools/image-mailmerge",
@@ -1251,6 +1291,10 @@
     "repo": "nazozero/NazoAuth",
     "category": "Auth & security"
   },
+  "netlab": {
+    "repo": "Alg0rix/netlab",
+    "category": "Developer tools"
+  },
   "nimbus": {
     "repo": "kclejeune/nimbus",
     "category": "Git & CI"
@@ -1418,6 +1462,10 @@
   "paa-pub": {
     "repo": "daryltd/paa.pub",
     "category": "CMS & docs"
+  },
+  "pagecast": {
+    "repo": "Amal-David/pagecast",
+    "category": "Developer tools"
   },
   "pagefeather": {
     "repo": "skyphusion-labs/pagefeather",
@@ -1699,6 +1747,14 @@
     "repo": "yesiamalex/Seiza",
     "category": "Chat & realtime"
   },
+  "sendmate": {
+    "repo": "m8team/sendmate",
+    "category": "Business"
+  },
+  "sendmcp": {
+    "repo": "agentfirsthq/sendmcp",
+    "category": "Email"
+  },
   "seo-audit": {
     "repo": "nurkamol/seo-audit",
     "category": "Analytics"
@@ -1779,6 +1835,10 @@
     "repo": "Soul-Brews-Studio/soul-brews-cat-lab-webhook-relay",
     "category": "Developer tools"
   },
+  "spinupmail": {
+    "repo": "ridvan/spinupmail",
+    "category": "Temporary email"
+  },
   "spore": {
     "repo": "acoyfellow/spore",
     "category": "Developer tools"
@@ -1855,6 +1915,10 @@
     "repo": "hjinco/synch",
     "category": "Notes"
   },
+  "t3flare": {
+    "repo": "spiritledsoftware/t3flare",
+    "category": "Developer tools"
+  },
   "tack": {
     "repo": "ascorbic/tack",
     "category": "Notes"
@@ -1906,6 +1970,10 @@
   "tempik": {
     "repo": "hirotomasato/tempik",
     "category": "Temporary email"
+  },
+  "tenzi": {
+    "repo": "ChibaLLC/tenzi",
+    "category": "Business"
   },
   "tg-transcribot": {
     "repo": "PublicAffairs/tg-transcribot",
