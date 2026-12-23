@@ -135,6 +135,10 @@
     "repo": "sachit1751-art/Audify",
     "category": "Media"
   },
+  "authflared": {
+    "repo": "Authflared/Authflared",
+    "category": "Auth & security"
+  },
   "authinbox": {
     "repo": "TooonyChen/AuthInbox",
     "category": "Email"
@@ -847,6 +851,10 @@
     "repo": "plivo-labs/glance",
     "category": "AI agents"
   },
+  "google-health-mcp": {
+    "repo": "stasnowaczyk/google-health-mcp",
+    "category": "Developer tools"
+  },
   "gproxy": {
     "repo": "LeenHawk/gproxy",
     "category": "LLM gateways"
@@ -970,6 +978,10 @@
   "img-shenzjd-com": {
     "repo": "wu529778790/img.shenzjd.com",
     "category": "Image hosting"
+  },
+  "immich-cloudflare": {
+    "repo": "krugerm/immich-cloudflare",
+    "category": "Media"
   },
   "imprint": {
     "repo": "acoyfellow/imprint",
@@ -1135,6 +1147,10 @@
     "repo": "tukiminya/lunacal",
     "category": "Business"
   },
+  "lunaprobe": {
+    "repo": "MarSeventh/LunaProbe",
+    "category": "Status pages"
+  },
   "lynxterm": {
     "repo": "LynxTR/lynxterm",
     "category": "Remote access"
@@ -1283,6 +1299,10 @@
     "repo": "aozorae/muse-telegram-bridge",
     "category": "Chat & realtime"
   },
+  "muse-war-room": {
+    "repo": "cheletomaleche/muse-war-room",
+    "category": "AI agents"
+  },
   "nabiz": {
     "repo": "productdevbook/nabiz",
     "category": "Status pages"
@@ -1374,6 +1394,10 @@
   "open-artifacts": {
     "repo": "coda0HQ/open-artifacts",
     "category": "AI agents"
+  },
+  "open-hardware-bom": {
+    "repo": "momoq/open-hardware-bom",
+    "category": "Developer tools"
   },
   "open-lc": {
     "repo": "LeUKi/open-lc",
@@ -1778,6 +1802,10 @@
   "shoalbase": {
     "repo": "Cherry/shoalbase",
     "category": "Developer tools"
+  },
+  "short-url-cfworker": {
+    "repo": "HappyGroupHub/short-url-cfworker",
+    "category": "Link shorteners"
   },
   "shortener": {
     "repo": "Agenty/shortener",
