@@ -23,6 +23,10 @@
     "repo": "Aelios-project/Aelios",
     "category": "LLM gateways"
   },
+  "agent-me": {
+    "repo": "YANGXULE1412/Agent-Me",
+    "category": "AI agents"
+  },
   "agent-memory": {
     "repo": "thisuxhq/agent-memory",
     "category": "AI agents"
@@ -182,6 +186,10 @@
   "binthere": {
     "repo": "nxfu/binthere",
     "category": "Pastebins"
+  },
+  "bitchord-flac-addon": {
+    "repo": "Unknown2077/bitchord-flac-addon",
+    "category": "Media"
   },
   "bitpify": {
     "repo": "Bitpify/Bitpify",
@@ -598,6 +606,10 @@
   "easy-gif": {
     "repo": "AkashRajpurohit/easy-gif",
     "category": "Media"
+  },
+  "edge-decoy": {
+    "repo": "brainfish-ai/edge-decoy",
+    "category": "Auth & security"
   },
   "edge-secrets": {
     "repo": "maciekaz/Edge-Secrets",
@@ -1538,6 +1550,10 @@
   "placeholders-dev": {
     "repo": "Cherry/placeholders.dev",
     "category": "Developer tools"
+  },
+  "pobdeck": {
+    "repo": "paulobrien/pobdeck",
+    "category": "Personal"
   },
   "podcasts": {
     "repo": "JamieCurnow/Podcasts",
