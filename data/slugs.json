@@ -75,6 +75,10 @@
     "repo": "charleswei118/aliasflare",
     "category": "Temporary email"
   },
+  "aliasflare-twme-tw": {
+    "repo": "TWME-TW/aliasflare",
+    "category": "Email"
+  },
   "all-set-tw": {
     "repo": "TedLin1993/all-set-tw",
     "category": "Finance"
@@ -991,6 +995,10 @@
     "repo": "wu529778790/img.shenzjd.com",
     "category": "Image hosting"
   },
+  "imgt": {
+    "repo": "fashn-AI/imgt",
+    "category": "Image hosting"
+  },
   "immich-cloudflare": {
     "repo": "krugerm/immich-cloudflare",
     "category": "Media"
@@ -1010,6 +1018,10 @@
   "instagram-dm-automation-free": {
     "repo": "MrWhiteHat-coder/Instagram-DM-Automation-Free",
     "category": "Business"
+  },
+  "instantdb-rust": {
+    "repo": "tsconfigdotjson/instantdb-rust",
+    "category": "Developer tools"
   },
   "instapaper-crosspoint-plugin": {
     "repo": "osteotek/instapaper.crosspoint-plugin",
@@ -1462,6 +1474,10 @@
   "openlist-worker": {
     "repo": "OpenListTeam/OpenList-Worker",
     "category": "Files & storage"
+  },
+  "openmimi": {
+    "repo": "rafazafar/openmimi",
+    "category": "Business"
   },
   "openshop": {
     "repo": "AJFrio/OpenShop",
@@ -2102,6 +2118,10 @@
   "vauly": {
     "repo": "jotyy/vauly",
     "category": "Auth & security"
+  },
+  "vera": {
+    "repo": "Oldales/vera",
+    "category": "Media"
   },
   "vibesdk": {
     "repo": "cloudflare/vibesdk",
