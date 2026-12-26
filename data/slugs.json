@@ -203,6 +203,10 @@
     "repo": "zllovesuki/bland",
     "category": "Notes"
   },
+  "blanklearn": {
+    "repo": "tverma101/BlankLearn",
+    "category": "Personal"
+  },
   "bolao-copa-do-mundo": {
     "repo": "victorrm/bolao-copa-do-mundo",
     "category": "Business"
@@ -1327,6 +1331,10 @@
     "repo": "cheletomaleche/muse-war-room",
     "category": "AI agents"
   },
+  "museprime": {
+    "repo": "shihabx01/museprime",
+    "category": "LLM gateways"
+  },
   "nabiz": {
     "repo": "productdevbook/nabiz",
     "category": "Status pages"
@@ -1698,6 +1706,10 @@
   "relay": {
     "repo": "YuriCrystal/relay",
     "category": "Link shorteners"
+  },
+  "relay-whitedragon-software": {
+    "repo": "whitedragon-software/relay",
+    "category": "Developer tools"
   },
   "relaybox": {
     "repo": "HueGild/RelayBox",
