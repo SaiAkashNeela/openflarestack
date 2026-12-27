@@ -607,6 +607,10 @@
     "repo": "littledivy/durable-git",
     "category": "Git & CI"
   },
+  "durable-thinking": {
+    "repo": "linxule/durable-thinking",
+    "category": "AI tools"
+  },
   "dyeink": {
     "repo": "subratomandal/dyeink",
     "category": "CMS & docs"
@@ -798,6 +802,10 @@
   "formzero": {
     "repo": "BohdanPetryshyn/formzero",
     "category": "Business"
+  },
+  "fotos": {
+    "repo": "saurabhhbansal/fotos",
+    "category": "Media"
   },
   "free4chat": {
     "repo": "i365dev/free4chat",
@@ -1090,6 +1098,10 @@
   "khras": {
     "repo": "SPARKY-CR/khras",
     "category": "Chat & realtime"
+  },
+  "kiku": {
+    "repo": "iad1tya/Kiku",
+    "category": "Notes"
   },
   "kopje": {
     "repo": "shuymn/kopje",
@@ -2046,6 +2058,10 @@
   "tenzi": {
     "repo": "ChibaLLC/tenzi",
     "category": "Business"
+  },
+  "tg-stream-cf-worker": {
+    "repo": "Kurdeus/tg-stream-cf-worker",
+    "category": "Chat & realtime"
   },
   "tg-transcribot": {
     "repo": "PublicAffairs/tg-transcribot",
