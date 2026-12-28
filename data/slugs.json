@@ -183,6 +183,10 @@
     "repo": "DullJZ/bashupload-r2",
     "category": "Files & storage"
   },
+  "beepette": {
+    "repo": "astiskala/beepette",
+    "category": "Chat & realtime"
+  },
   "belki": {
     "repo": "GetBelki/belki",
     "category": "AI tools"
@@ -1271,6 +1275,10 @@
     "repo": "angristan/meridian",
     "category": "Notes"
   },
+  "meshflare": {
+    "repo": "bgwastu/meshflare",
+    "category": "Auth & security"
+  },
   "mi-health-mcp": {
     "repo": "wusaki0723/mi-health-mcp",
     "category": "Personal"
@@ -1679,6 +1687,10 @@
     "repo": "kan/ratatoskr",
     "category": "RSS & reading"
   },
+  "rayneo-cli": {
+    "repo": "VanceHud/rayneo-cli",
+    "category": "Personal"
+  },
   "rc-pos": {
     "repo": "ranajahanzaib/rc-pos",
     "category": "Business"
@@ -1854,6 +1866,10 @@
   "sharehtml": {
     "repo": "jonesphillip/sharehtml",
     "category": "AI agents"
+  },
+  "sheem-netease": {
+    "repo": "deeeeone/sheem-netease",
+    "category": "Media"
   },
   "shoalbase": {
     "repo": "Cherry/shoalbase",
@@ -2262,6 +2278,10 @@
   "ynab-mcp-server": {
     "repo": "calebl/ynab-mcp-server",
     "category": "Finance"
+  },
+  "yomeru": {
+    "repo": "Ashar117/yomeru",
+    "category": "RSS & reading"
   },
   "zerobin": {
     "repo": "suminhthanh/zerobin",
