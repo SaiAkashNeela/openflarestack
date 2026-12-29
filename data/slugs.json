@@ -451,6 +451,10 @@
     "repo": "iamwarning/cloudflare-worker-jorgel",
     "category": "Developer tools"
   },
+  "cloudmail": {
+    "repo": "ferdousbhai/cloudmail",
+    "category": "Email"
+  },
   "cloudmark": {
     "repo": "wesleyel/cloudmark",
     "category": "Personal"
@@ -1339,6 +1343,10 @@
     "repo": "ldjx7/multi-agent-account-manager",
     "category": "AI tools"
   },
+  "multi-muse": {
+    "repo": "zzzzes/multi-muse",
+    "category": "AI tools"
+  },
   "muse-task-coordinator": {
     "repo": "jimu2000/muse-task-coordinator",
     "category": "AI agents"
@@ -2088,7 +2096,7 @@
     "category": "Chat & realtime"
   },
   "threshold": {
-    "repo": "KareemmSayed/Threshold",
+    "repo": "KareemmSayed/Threshold-Garmin-MCP",
     "category": "AI tools"
   },
   "timoot": {
