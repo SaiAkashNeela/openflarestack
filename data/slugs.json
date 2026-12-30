@@ -627,6 +627,10 @@
     "repo": "AkashRajpurohit/easy-gif",
     "category": "Media"
   },
+  "easytier-workers-websocket": {
+    "repo": "Teleseon/Easytier-Workers-Websocket",
+    "category": "Chat & realtime"
+  },
   "edge-decoy": {
     "repo": "brainfish-ai/edge-decoy",
     "category": "Auth & security"
@@ -1515,6 +1519,10 @@
     "repo": "rafazafar/openmimi",
     "category": "Business"
   },
+  "openrepairpos": {
+    "repo": "turkert/openrepairpos",
+    "category": "Business"
+  },
   "openshop": {
     "repo": "AJFrio/OpenShop",
     "category": "Shops & payments"
@@ -2025,6 +2033,10 @@
   },
   "t3flare": {
     "repo": "spiritledsoftware/t3flare",
+    "category": "Developer tools"
+  },
+  "tabernetes": {
+    "repo": "jkroepke/tabernetes",
     "category": "Developer tools"
   },
   "tack": {
