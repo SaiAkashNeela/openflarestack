@@ -143,6 +143,10 @@
     "repo": "sachit1751-art/Audify",
     "category": "Media"
   },
+  "auralis": {
+    "repo": "Rueded/AURALIS",
+    "category": "Media"
+  },
   "authflared": {
     "repo": "Authflared/Authflared",
     "category": "Auth & security"
@@ -663,6 +667,10 @@
     "repo": "hayaran/Edgemetry",
     "category": "Analytics"
   },
+  "edgestash": {
+    "repo": "hhy-2021/EdgeStash",
+    "category": "Files & storage"
+  },
   "elm-chat": {
     "repo": "workrr-ai/elm-chat",
     "category": "Chat & realtime"
@@ -930,6 +938,10 @@
   "hatoba": {
     "repo": "scarletkc/Hatoba",
     "category": "Remote access"
+  },
+  "headquarter": {
+    "repo": "itsmebillah/headquarter",
+    "category": "AI tools"
   },
   "health-monitor": {
     "repo": "mcontartesi/health-monitor",
@@ -1624,7 +1636,7 @@
     "category": "Developer tools"
   },
   "pobdeck": {
-    "repo": "paulobrien/pobdeck",
+    "repo": "paulobrien/bot-deck",
     "category": "Personal"
   },
   "podcasts": {
@@ -2131,6 +2143,10 @@
     "repo": "TimoWilhelm/timoot",
     "category": "Chat & realtime"
   },
+  "tindle-os": {
+    "repo": "tejalgoyal2/tindle-os",
+    "category": "Personal"
+  },
   "torah-mcp": {
     "repo": "JonathanB555/torah-mcp",
     "category": "Developer tools"
@@ -2274,6 +2290,10 @@
   "wiki3-ai-site": {
     "repo": "wiki3-ai/wiki3-ai-site",
     "category": "AI tools"
+  },
+  "wireseal": {
+    "repo": "arshiaxbt/wireseal",
+    "category": "LLM gateways"
   },
   "wisp-science": {
     "repo": "xuzhougeng/wisp-science",
