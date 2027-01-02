@@ -891,6 +891,10 @@
     "repo": "elkimek/get-based",
     "category": "Personal"
   },
+  "ghcr-badge": {
+    "repo": "eliasbenb/ghcr-badge",
+    "category": "Developer tools"
+  },
   "git-on-cloudflare": {
     "repo": "zllovesuki/git-on-cloudflare",
     "category": "Git & CI"
@@ -975,6 +979,10 @@
     "repo": "abc123-hubish/HO-FMusic-Folia",
     "category": "Media"
   },
+  "holmes": {
+    "repo": "jjeremycai/holmes",
+    "category": "AI agents"
+  },
   "homekb": {
     "repo": "do-md/homekb",
     "category": "Notes"
@@ -986,6 +994,10 @@
   "hookforms-cloud": {
     "repo": "bts-io/hookforms-cloud",
     "category": "Notifications"
+  },
+  "hop": {
+    "repo": "nxfu/hop",
+    "category": "Link shorteners"
   },
   "horizon-pocket-edition-ios": {
     "repo": "shopifygav222/horizon-pocket-edition-ios",
@@ -1359,6 +1371,10 @@
     "repo": "one-ea/Monolith",
     "category": "CMS & docs"
   },
+  "mov": {
+    "repo": "restinnotes/Mov",
+    "category": "Media"
+  },
   "mshare": {
     "repo": "minorcell/mshare",
     "category": "Files & storage"
@@ -1479,6 +1495,10 @@
     "repo": "mibgb65-cloud/OmniMail",
     "category": "Email"
   },
+  "omnime-app": {
+    "repo": "omnifyproject/omnime-app",
+    "category": "Media"
+  },
   "open-artifacts": {
     "repo": "coda0HQ/open-artifacts",
     "category": "AI agents"
@@ -1511,6 +1531,10 @@
     "repo": "icheer/openai-webui-lite",
     "category": "AI tools"
   },
+  "openchat": {
+    "repo": "OpenChatRun/OpenChat",
+    "category": "Business"
+  },
   "opencode-cowork-proxy": {
     "repo": "cucoleadan/opencode-cowork-proxy",
     "category": "LLM gateways"
@@ -1534,6 +1558,10 @@
   "openinspection": {
     "repo": "InspectorHub/OpenInspection",
     "category": "Business"
+  },
+  "openlist-next": {
+    "repo": "LegspCpd/openlist-next",
+    "category": "Files & storage"
   },
   "openlist-worker": {
     "repo": "OpenListTeam/OpenList-Worker",
@@ -2123,6 +2151,10 @@
     "repo": "ChibaLLC/tenzi",
     "category": "Business"
   },
+  "tethys": {
+    "repo": "danromero/tethys",
+    "category": "Community"
+  },
   "tg-stream-cf-worker": {
     "repo": "Kurdeus/tg-stream-cf-worker",
     "category": "Chat & realtime"
@@ -2145,6 +2177,10 @@
   },
   "tindle-os": {
     "repo": "tejalgoyal2/tindle-os",
+    "category": "Personal"
+  },
+  "to": {
+    "repo": "momentmaker/to",
     "category": "Personal"
   },
   "torah-mcp": {
@@ -2346,6 +2382,10 @@
   "yomeru": {
     "repo": "Ashar117/yomeru",
     "category": "RSS & reading"
+  },
+  "zeno": {
+    "repo": "EggFine/Zeno",
+    "category": "AI agents"
   },
   "zerobin": {
     "repo": "suminhthanh/zerobin",
